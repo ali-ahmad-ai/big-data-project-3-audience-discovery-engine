@@ -1,0 +1,58 @@
+name: Build and test
+
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/build.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unpack the code
+        run: |
+          python - <<'EOF'
+          import glob, os, re, shutil
+          for part in sorted(glob.glob("bundle/*.txt")):
+              text = open(part, encoding="utf-8").read()
+              for block in re.split(r"^@@@ ", text, flags=re.M)[1:]:
+                  name, body = block.split("\n", 1)
+                  name = name.strip()
+                  if name in ("run_all.py", "src/models.py", "src/app_template.html"):
+                      body = body.replace(chr(0x6FF), "\\u06ff")
+                  os.makedirs(os.path.dirname(name) or ".", exist_ok=True)
+                  open(name, "w", encoding="utf-8").write(body.rstrip("\n") + "\n")
+                  print("wrote", name)
+          shutil.rmtree("bundle", ignore_errors=True)
+          EOF
+      - name: Install
+        run: |
+          pip install -q -r requirements.txt
+          playwright install --with-deps chromium
+          sudo apt-get install -y -qq libreoffice-writer fonts-crosextra-carlito fonts-noto-core fonts-noto-color-emoji
+      - name: Run everything
+        run: python run_all.py
+      - name: Make the PDF
+        run: soffice --headless --convert-to pdf Project_Report.docx
+      - name: Make the ZIP
+        run: |
+          rm -f audience_discovery_engine.zip
+          mkdir -p /tmp/z/audience_discovery_engine
+          rsync -a --exclude .git --exclude .github --exclude __pycache__ --exclude .pytest_cache --exclude data/real_roman_urdu.csv ./ /tmp/z/audience_discovery_engine/
+          (cd /tmp/z && zip -qr "$GITHUB_WORKSPACE/audience_discovery_engine.zip" audience_discovery_engine)
+      - name: Save the results
+        run: |
+          touch .nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Build: data, results, web app, screenshots and report" || echo "Nothing new"
+          git push
