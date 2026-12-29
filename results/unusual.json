@@ -1,0 +1,1527 @@
+[
+ {
+  "post_id": "P1668",
+  "brand": "Brand A",
+  "platform": "Instagram",
+  "campaign": "Eid Collection",
+  "content_type": "Product photo",
+  "likes": 42318,
+  "comments": 64,
+  "shares": null,
+  "views": null,
+  "q": 4.749645391853274e-13,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.018432215818496713,
+    "text": "Comments per like only 2% of the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 26.01585418755411,
+    "text": "Likes 26.0 times the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P0936",
+  "brand": "Brand D",
+  "platform": "Instagram",
+  "campaign": "Everyday",
+  "content_type": "Sale announcement",
+  "likes": 8347,
+  "comments": 24,
+  "shares": null,
+  "views": 28808,
+  "q": 3.4023952169138443e-11,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.02432846445489602,
+    "text": "Comments per like only 2% of the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 11.798746601357943,
+    "text": "Likes 11.8 times the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P2979",
+  "brand": "Brand D",
+  "platform": "TikTok",
+  "campaign": "11.11 Sale",
+  "content_type": "Product photo",
+  "likes": 4293,
+  "comments": 10,
+  "shares": 107,
+  "views": 29257,
+  "q": 8.446606529887529e-10,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.030182813882207175,
+    "text": "Comments per like only 3% of the expected level"
+   },
+   {
+    "signal": "Comments",
+    "ratio": 0.12517516823559333,
+    "text": "Comments only 13% of the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P1152",
+  "brand": "Brand C",
+  "platform": "Facebook",
+  "campaign": "Summer Lawn",
+  "content_type": "Influencer post",
+  "likes": 9611,
+  "comments": 14,
+  "shares": 95,
+  "views": 19878,
+  "q": 8.48040973915908e-10,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.03072946317397232,
+    "text": "Comments per like only 3% of the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 11.296682200545765,
+    "text": "Likes 11.3 times the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P1580",
+  "brand": "Brand B",
+  "platform": "Instagram",
+  "campaign": "Summer Lawn",
+  "content_type": "Product photo",
+  "likes": 10441,
+  "comments": 25,
+  "shares": 56,
+  "views": null,
+  "q": 1.0594452844068045e-09,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.03158949166327608,
+    "text": "Comments per like only 3% of the expected level"
+   },
+   {
+    "signal": "Shares per like",
+    "ratio": 0.11579060551012914,
+    "text": "Shares per like only 12% of the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 9.434056993650985,
+    "text": "Likes 9.4 times the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P0989",
+  "brand": "Brand E",
+  "platform": "Facebook",
+  "campaign": "Everyday",
+  "content_type": "Influencer post",
+  "likes": 3455,
+  "comments": 5,
+  "shares": 28,
+  "views": 7918,
+  "q": 4.105653684914927e-09,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.03480233755745557,
+    "text": "Comments per like only 3% of the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 7.773092508479977,
+    "text": "Likes 7.8 times the expected level"
+   },
+   {
+    "signal": "Shares per like",
+    "ratio": 0.18832764480650976,
+    "text": "Shares per like only 19% of the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P1871",
+  "brand": "Brand E",
+  "platform": "Facebook",
+  "campaign": "Everyday",
+  "content_type": "Styling video",
+  "likes": 4438,
+  "comments": 8,
+  "shares": 29,
+  "views": 11408,
+  "q": 5.054103183266054e-09,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.035619461907267565,
+    "text": "Comments per like only 4% of the expected level"
+   },
+   {
+    "signal": "Shares per like",
+    "ratio": 0.07273203010112635,
+    "text": "Shares per like only 7% of the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 11.365664460619543,
+    "text": "Likes 11.4 times the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P0890",
+  "brand": "Brand C",
+  "platform": "Facebook",
+  "campaign": "Eid Collection",
+  "content_type": "Product photo",
+  "likes": 905,
+  "comments": 114,
+  "shares": 56,
+  "views": null,
+  "q": 1.5484183867499692e-08,
+  "why": [
+   {
+    "signal": "Availability comments",
+    "ratio": 5.340085638998683,
+    "text": "Availability comments: 25 of 33 sampled comments, 5.3 times the usual share"
+   }
+  ],
+  "check": "Check stock and restock dates."
+ },
+ {
+  "post_id": "P2634",
+  "brand": "Brand B",
+  "platform": "Instagram",
+  "campaign": "11.11 Sale",
+  "content_type": "Product photo",
+  "likes": 1439,
+  "comments": 188,
+  "shares": 77,
+  "views": null,
+  "q": 5.5866059645457854e-08,
+  "why": [
+   {
+    "signal": "Delivery complaints",
+    "ratio": 11.256648936170214,
+    "text": "Delivery complaints: 15 of 24 sampled comments, 11.3 times the usual share"
+   }
+  ],
+  "check": "Check courier and order records for this campaign."
+ },
+ {
+  "post_id": "P1033",
+  "brand": "Brand A",
+  "platform": "Facebook",
+  "campaign": "Summer Lawn",
+  "content_type": "Styling video",
+  "likes": 2455,
+  "comments": 6,
+  "shares": 57,
+  "views": 15563,
+  "q": 2.8018587497176055e-07,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.04777869635962608,
+    "text": "Comments per like only 5% of the expected level"
+   },
+   {
+    "signal": "Comments",
+    "ratio": 0.0988917716844384,
+    "text": "Comments only 10% of the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P0070",
+  "brand": "Brand B",
+  "platform": "Instagram",
+  "campaign": "Eid Collection",
+  "content_type": "Eid campaign",
+  "likes": 23692,
+  "comments": 78,
+  "shares": 103,
+  "views": 56329,
+  "q": 1.2035556732455121e-06,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.05339231727218914,
+    "text": "Comments per like only 5% of the expected level"
+   },
+   {
+    "signal": "Shares per like",
+    "ratio": 0.08733956233836518,
+    "text": "Shares per like only 9% of the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 12.65955729980791,
+    "text": "Likes 12.7 times the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P2086",
+  "brand": "Brand C",
+  "platform": "Instagram",
+  "campaign": "Everyday",
+  "content_type": "Reel",
+  "likes": 1213,
+  "comments": 153,
+  "shares": 1340,
+  "views": 42480,
+  "q": 1.2804373396975245e-06,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 21.58742156243931,
+    "text": "Shares per like 21.6 times the expected level"
+   },
+   {
+    "signal": "Shares",
+    "ratio": 18.207319610699425,
+    "text": "Shares 18.2 times the expected level"
+   }
+  ],
+  "check": "People are passing this on. Find out why and test the idea again."
+ },
+ {
+  "post_id": "P2949",
+  "brand": "Brand C",
+  "platform": "Facebook",
+  "campaign": "11.11 Sale",
+  "content_type": "Reel",
+  "likes": 7429,
+  "comments": 22,
+  "shares": 48,
+  "views": 17152,
+  "q": 1.4050768019605941e-06,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.054663638465968646,
+    "text": "Comments per like only 5% of the expected level"
+   },
+   {
+    "signal": "Shares per like",
+    "ratio": 0.12887163787826703,
+    "text": "Shares per like only 13% of the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 7.765536578154643,
+    "text": "Likes 7.8 times the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P1653",
+  "brand": "Brand C",
+  "platform": "Facebook",
+  "campaign": "11.11 Sale",
+  "content_type": "Styling video",
+  "likes": 4172,
+  "comments": 16,
+  "shares": 33,
+  "views": 12951,
+  "q": 1.6309500464888365e-05,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.06689019742167374,
+    "text": "Comments per like only 7% of the expected level"
+   },
+   {
+    "signal": "Shares per like",
+    "ratio": 0.09338854782863179,
+    "text": "Shares per like only 9% of the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P1999",
+  "brand": "Brand A",
+  "platform": "Facebook",
+  "campaign": "Everyday",
+  "content_type": "Sale announcement",
+  "likes": 3407,
+  "comments": 240,
+  "shares": 14,
+  "views": 91216,
+  "q": 1.6309500464888365e-05,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 0.057485325418811385,
+    "text": "Shares per like only 6% of the expected level"
+   }
+  ],
+  "check": "Lower than similar posts. Check timing, caption and visibility."
+ },
+ {
+  "post_id": "P2948",
+  "brand": "Brand B",
+  "platform": "Facebook",
+  "campaign": "12.12 Sale",
+  "content_type": "Sale announcement",
+  "likes": 3694,
+  "comments": 29,
+  "shares": 62,
+  "views": 16340,
+  "q": 1.6309500464888365e-05,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.06683128537361972,
+    "text": "Comments per like only 7% of the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P0250",
+  "brand": "Brand A",
+  "platform": "Facebook",
+  "campaign": "11.11 Sale",
+  "content_type": "Reel",
+  "likes": 2225,
+  "comments": 193,
+  "shares": 1981,
+  "views": 63696,
+  "q": 1.7055146507567693e-05,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 17.07528521811648,
+    "text": "Shares per like 17.1 times the expected level"
+   },
+   {
+    "signal": "Shares",
+    "ratio": 25.112113175991443,
+    "text": "Shares 25.1 times the expected level"
+   }
+  ],
+  "check": "People are passing this on. Find out why and test the idea again."
+ },
+ {
+  "post_id": "P2589",
+  "brand": "Brand B",
+  "platform": "Instagram",
+  "campaign": "11.11 Sale",
+  "content_type": "Reel",
+  "likes": 2153,
+  "comments": 178,
+  "shares": 99,
+  "views": 69482,
+  "q": 2.2086969574052425e-05,
+  "why": [
+   {
+    "signal": "Delivery complaints",
+    "ratio": 8.600866634569089,
+    "text": "Delivery complaints: 14 of 31 sampled comments, 8.6 times the usual share"
+   }
+  ],
+  "check": "Check courier and order records for this campaign."
+ },
+ {
+  "post_id": "P0170",
+  "brand": "Brand B",
+  "platform": "Facebook",
+  "campaign": "Summer Lawn",
+  "content_type": "Reel",
+  "likes": 1646,
+  "comments": 75,
+  "shares": 144,
+  "views": 37429,
+  "q": 7.275270577542824e-05,
+  "why": [
+   {
+    "signal": "Availability comments",
+    "ratio": 5.65383550263085,
+    "text": "Availability comments: 16 of 23 sampled comments, 5.7 times the usual share"
+   }
+  ],
+  "check": "Check stock and restock dates."
+ },
+ {
+  "post_id": "P0786",
+  "brand": "Brand D",
+  "platform": "Instagram",
+  "campaign": "Everyday",
+  "content_type": "Styling video",
+  "likes": 522,
+  "comments": 25,
+  "shares": 635,
+  "views": 12749,
+  "q": 0.00012414344202497783,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 14.208890689253876,
+    "text": "Shares per like 14.2 times the expected level"
+   },
+   {
+    "signal": "Shares",
+    "ratio": 8.49966114302744,
+    "text": "Shares 8.5 times the expected level"
+   }
+  ],
+  "check": "People are passing this on. Find out why and test the idea again."
+ },
+ {
+  "post_id": "P1409",
+  "brand": "Brand B",
+  "platform": "Instagram",
+  "campaign": "Eid Collection",
+  "content_type": "Eid campaign",
+  "likes": 26535,
+  "comments": 736,
+  "shares": 98,
+  "views": 234040,
+  "q": 0.00021703269399006377,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 0.0742975862252052,
+    "text": "Shares per like only 7% of the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 14.165536243845247,
+    "text": "Likes 14.2 times the expected level"
+   },
+   {
+    "signal": "Views",
+    "ratio": 5.993437509324487,
+    "text": "Views 6.0 times the expected level"
+   }
+  ],
+  "check": "Strong reach. Check if it was boosted. If not, reuse the idea."
+ },
+ {
+  "post_id": "P0966",
+  "brand": "Brand D",
+  "platform": "Facebook",
+  "campaign": "Eid Collection",
+  "content_type": "Product photo",
+  "likes": 5728,
+  "comments": 85,
+  "shares": 18,
+  "views": null,
+  "q": 0.00027309367410939235,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 0.07617873122454102,
+    "text": "Shares per like only 8% of the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 13.31442639424474,
+    "text": "Likes 13.3 times the expected level"
+   },
+   {
+    "signal": "Comments per like",
+    "ratio": 0.17835148736026085,
+    "text": "Comments per like only 18% of the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P0067",
+  "brand": "Brand A",
+  "platform": "Instagram",
+  "campaign": "Eid Collection",
+  "content_type": "Influencer post",
+  "likes": 1830,
+  "comments": 180,
+  "shares": 38,
+  "views": 34677,
+  "q": 0.0002976654941123243,
+  "why": [
+   {
+    "signal": "Delivery complaints",
+    "ratio": 7.650392327811683,
+    "text": "Delivery complaints: 13 of 31 sampled comments, 7.7 times the usual share"
+   }
+  ],
+  "check": "Check courier and order records for this campaign."
+ },
+ {
+  "post_id": "P2007",
+  "brand": "Brand B",
+  "platform": "Facebook",
+  "campaign": "11.11 Sale",
+  "content_type": "Sale announcement",
+  "likes": 684,
+  "comments": 124,
+  "shares": 83,
+  "views": 15254,
+  "q": 0.0002976654941123243,
+  "why": [
+   {
+    "signal": "Price comments",
+    "ratio": 4.955185659411011,
+    "text": "Price comments: 18 of 33 sampled comments, 5.0 times the usual share"
+   }
+  ],
+  "check": "Review the price shown and compare with similar suits."
+ },
+ {
+  "post_id": "P0146",
+  "brand": "Brand A",
+  "platform": "Facebook",
+  "campaign": "11.11 Sale",
+  "content_type": "Styling video",
+  "likes": 10881,
+  "comments": 236,
+  "shares": 148,
+  "views": 429976,
+  "q": 0.0004049839003009458,
+  "why": [
+   {
+    "signal": "Views",
+    "ratio": 15.281431603458387,
+    "text": "Views 15.3 times the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 8.431033001706497,
+    "text": "Likes 8.4 times the expected level"
+   },
+   {
+    "signal": "Shares per like",
+    "ratio": 0.15311621349223586,
+    "text": "Shares per like only 15% of the expected level"
+   }
+  ],
+  "check": "Strong reach. Check if it was boosted. If not, reuse the idea."
+ },
+ {
+  "post_id": "P1362",
+  "brand": "Brand C",
+  "platform": "Instagram",
+  "campaign": "Eid Collection",
+  "content_type": "Eid campaign",
+  "likes": 5999,
+  "comments": 34,
+  "shares": 64,
+  "views": 21655,
+  "q": 0.0004049839003009458,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.09093494304959142,
+    "text": "Comments per like only 9% of the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P2272",
+  "brand": "Brand E",
+  "platform": "TikTok",
+  "campaign": "11.11 Sale",
+  "content_type": "Styling video",
+  "likes": 1527,
+  "comments": 181,
+  "shares": 195,
+  "views": 32521,
+  "q": 0.00047935935705401103,
+  "why": [
+   {
+    "signal": "Price comments",
+    "ratio": 4.462121212121213,
+    "text": "Price comments: 19 of 33 sampled comments, 4.5 times the usual share"
+   }
+  ],
+  "check": "Review the price shown and compare with similar suits."
+ },
+ {
+  "post_id": "P0558",
+  "brand": "Brand A",
+  "platform": "TikTok",
+  "campaign": "Everyday",
+  "content_type": "Sale announcement",
+  "likes": 2854,
+  "comments": 263,
+  "shares": 114,
+  "views": 40421,
+  "q": 0.0005295229124657298,
+  "why": [
+   {
+    "signal": "Availability comments",
+    "ratio": 6.37888198757764,
+    "text": "Availability comments: 13 of 21 sampled comments, 6.4 times the usual share"
+   }
+  ],
+  "check": "Check stock and restock dates."
+ },
+ {
+  "post_id": "P2636",
+  "brand": "Brand B",
+  "platform": "TikTok",
+  "campaign": "Everyday",
+  "content_type": "Styling video",
+  "likes": 13866,
+  "comments": 307,
+  "shares": 101,
+  "views": 258678,
+  "q": 0.0005458467119038958,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 0.08331378510275173,
+    "text": "Shares per like only 8% of the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 6.205339677823266,
+    "text": "Likes 6.2 times the expected level"
+   }
+  ],
+  "check": "Strong reach. Check if it was boosted. If not, reuse the idea."
+ },
+ {
+  "post_id": "P1979",
+  "brand": "Brand D",
+  "platform": "TikTok",
+  "campaign": "12.12 Sale",
+  "content_type": "Sale announcement",
+  "likes": 877,
+  "comments": 150,
+  "shares": 717,
+  "views": 26591,
+  "q": 0.0007784506658525633,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 11.569171398583338,
+    "text": "Shares per like 11.6 times the expected level"
+   },
+   {
+    "signal": "Shares",
+    "ratio": 9.428775297706633,
+    "text": "Shares 9.4 times the expected level"
+   }
+  ],
+  "check": "People are passing this on. Find out why and test the idea again."
+ },
+ {
+  "post_id": "P0833",
+  "brand": "Brand B",
+  "platform": "TikTok",
+  "campaign": "11.11 Sale",
+  "content_type": "Product photo",
+  "likes": 12426,
+  "comments": 1169,
+  "shares": 99,
+  "views": 571425,
+  "q": 0.0008150269230252164,
+  "why": [
+   {
+    "signal": "Views",
+    "ratio": 13.956045108541739,
+    "text": "Views 14.0 times the expected level"
+   },
+   {
+    "signal": "Comments",
+    "ratio": 8.143797165434258,
+    "text": "Comments 8.1 times the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 6.9394198221838606,
+    "text": "Likes 6.9 times the expected level"
+   }
+  ],
+  "check": "Strong reach. Check if it was boosted. If not, reuse the idea."
+ },
+ {
+  "post_id": "P2721",
+  "brand": "Brand C",
+  "platform": "TikTok",
+  "campaign": "11.11 Sale",
+  "content_type": "Reel",
+  "likes": 2790,
+  "comments": 189,
+  "shares": 88,
+  "views": 60800,
+  "q": 0.0008338634591642981,
+  "why": [
+   {
+    "signal": "Delivery complaints",
+    "ratio": 5.71055381400209,
+    "text": "Delivery complaints: 15 of 33 sampled comments, 5.7 times the usual share"
+   }
+  ],
+  "check": "Check courier and order records for this campaign."
+ },
+ {
+  "post_id": "P0550",
+  "brand": "Brand D",
+  "platform": "Instagram",
+  "campaign": "Eid Collection",
+  "content_type": "Reel",
+  "likes": 672,
+  "comments": 10,
+  "shares": 30,
+  "views": 5956,
+  "q": 0.0008908917607272974,
+  "why": [
+   {
+    "signal": "Availability comments",
+    "ratio": 5.463949843260187,
+    "text": "Availability comments: 14 of 22 sampled comments, 5.5 times the usual share"
+   }
+  ],
+  "check": "Check stock and restock dates."
+ },
+ {
+  "post_id": "P2518",
+  "brand": "Brand E",
+  "platform": "TikTok",
+  "campaign": "Everyday",
+  "content_type": "Sale announcement",
+  "likes": 6668,
+  "comments": 74,
+  "shares": 53,
+  "views": 13073,
+  "q": 0.0008908917607272974,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.09986119012253854,
+    "text": "Comments per like only 10% of the expected level"
+   },
+   {
+    "signal": "Shares per like",
+    "ratio": 0.11208813706663545,
+    "text": "Shares per like only 11% of the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 8.606891765620734,
+    "text": "Likes 8.6 times the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P1581",
+  "brand": "Brand C",
+  "platform": "Facebook",
+  "campaign": "12.12 Sale",
+  "content_type": "Product photo",
+  "likes": 330,
+  "comments": 22,
+  "shares": 15,
+  "views": null,
+  "q": 0.0011350304041751527,
+  "why": [
+   {
+    "signal": "Availability comments",
+    "ratio": 4.438204508856684,
+    "text": "Availability comments: 17 of 27 sampled comments, 4.4 times the usual share"
+   }
+  ],
+  "check": "Check stock and restock dates."
+ },
+ {
+  "post_id": "P1944",
+  "brand": "Brand D",
+  "platform": "Instagram",
+  "campaign": "Summer Lawn",
+  "content_type": "Reel",
+  "likes": 414,
+  "comments": 39,
+  "shares": 212,
+  "views": 14947,
+  "q": 0.0020266510185880083,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 10.354861795213276,
+    "text": "Shares per like 10.4 times the expected level"
+   }
+  ],
+  "check": "People are passing this on. Find out why and test the idea again."
+ },
+ {
+  "post_id": "P0073",
+  "brand": "Brand D",
+  "platform": "Instagram",
+  "campaign": "Everyday",
+  "content_type": "Reel",
+  "likes": 411,
+  "comments": 43,
+  "shares": 211,
+  "views": 18166,
+  "q": 0.0022922633381540778,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 10.200470685090933,
+    "text": "Shares per like 10.2 times the expected level"
+   }
+  ],
+  "check": "People are passing this on. Find out why and test the idea again."
+ },
+ {
+  "post_id": "P1704",
+  "brand": "Brand A",
+  "platform": "Facebook",
+  "campaign": "Everyday",
+  "content_type": "Product photo",
+  "likes": 962,
+  "comments": 142,
+  "shares": 38,
+  "views": null,
+  "q": 0.002326870335962703,
+  "why": [
+   {
+    "signal": "Price comments",
+    "ratio": 3.850368809272919,
+    "text": "Price comments: 18 of 26 sampled comments, 3.9 times the usual share"
+   }
+  ],
+  "check": "Review the price shown and compare with similar suits."
+ },
+ {
+  "post_id": "P0793",
+  "brand": "Brand B",
+  "platform": "Instagram",
+  "campaign": "11.11 Sale",
+  "content_type": "Styling video",
+  "likes": 2104,
+  "comments": 179,
+  "shares": null,
+  "views": 37472,
+  "q": 0.0025327952961022213,
+  "why": [
+   {
+    "signal": "Availability comments",
+    "ratio": 4.001814882032668,
+    "text": "Availability comments: 18 of 29 sampled comments, 4.0 times the usual share"
+   }
+  ],
+  "check": "Check stock and restock dates."
+ },
+ {
+  "post_id": "P0956",
+  "brand": "Brand A",
+  "platform": "Instagram",
+  "campaign": "Summer Lawn",
+  "content_type": "Product photo",
+  "likes": 3322,
+  "comments": 30,
+  "shares": null,
+  "views": null,
+  "q": 0.0025652997113864333,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.11206581402967333,
+    "text": "Comments per like only 11% of the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P1688",
+  "brand": "Brand D",
+  "platform": "Instagram",
+  "campaign": "Eid Collection",
+  "content_type": "Influencer post",
+  "likes": 4684,
+  "comments": 69,
+  "shares": 672,
+  "views": 30435,
+  "q": 0.003988379177498041,
+  "why": [
+   {
+    "signal": "Shares",
+    "ratio": 15.993251447416341,
+    "text": "Shares 16.0 times the expected level"
+   }
+  ],
+  "check": "People are passing this on. Find out why and test the idea again."
+ },
+ {
+  "post_id": "P0712",
+  "brand": "Brand E",
+  "platform": "Instagram",
+  "campaign": "12.12 Sale",
+  "content_type": "Influencer post",
+  "likes": 1681,
+  "comments": 9,
+  "shares": 39,
+  "views": 5640,
+  "q": 0.004250203431824894,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.11824433052891703,
+    "text": "Comments per like only 12% of the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P0184",
+  "brand": "Brand E",
+  "platform": "Instagram",
+  "campaign": "Summer Lawn",
+  "content_type": "Styling video",
+  "likes": 882,
+  "comments": 35,
+  "shares": 726,
+  "views": 19301,
+  "q": 0.004451056806606229,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 9.34560353728264,
+    "text": "Shares per like 9.3 times the expected level"
+   },
+   {
+    "signal": "Shares",
+    "ratio": 12.26463262232813,
+    "text": "Shares 12.3 times the expected level"
+   }
+  ],
+  "check": "People are passing this on. Find out why and test the idea again."
+ },
+ {
+  "post_id": "P1756",
+  "brand": "Brand B",
+  "platform": "TikTok",
+  "campaign": "Summer Lawn",
+  "content_type": "Styling video",
+  "likes": 1984,
+  "comments": 165,
+  "shares": 410,
+  "views": 56739,
+  "q": 0.004451056806606229,
+  "why": [
+   {
+    "signal": "Availability comments",
+    "ratio": 3.8684210526315788,
+    "text": "Availability comments: 18 of 30 sampled comments, 3.9 times the usual share"
+   }
+  ],
+  "check": "Check stock and restock dates."
+ },
+ {
+  "post_id": "P2188",
+  "brand": "Brand E",
+  "platform": "Facebook",
+  "campaign": "Everyday",
+  "content_type": "Product photo",
+  "likes": 3229,
+  "comments": 40,
+  "shares": 28,
+  "views": null,
+  "q": 0.004451056806606229,
+  "why": [
+   {
+    "signal": "Likes",
+    "ratio": 11.515874918591985,
+    "text": "Likes 11.5 times the expected level"
+   },
+   {
+    "signal": "Comments per like",
+    "ratio": 0.15745935849567153,
+    "text": "Comments per like only 16% of the expected level"
+   },
+   {
+    "signal": "Shares per like",
+    "ratio": 0.17892429644532792,
+    "text": "Shares per like only 18% of the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
+  "post_id": "P1444",
+  "brand": "Brand E",
+  "platform": "Facebook",
+  "campaign": "11.11 Sale",
+  "content_type": "Product photo",
+  "likes": 213,
+  "comments": 18,
+  "shares": 89,
+  "views": null,
+  "q": 0.008109242185023862,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 8.754315772276769,
+    "text": "Shares per like 8.8 times the expected level"
+   }
+  ],
+  "check": "People are passing this on. Find out why and test the idea again."
+ },
+ {
+  "post_id": "P1644",
+  "brand": "Brand A",
+  "platform": "Instagram",
+  "campaign": "Everyday",
+  "content_type": "Product photo",
+  "likes": 741,
+  "comments": 125,
+  "shares": 21,
+  "views": null,
+  "q": 0.008862035476491871,
+  "why": [
+   {
+    "signal": "Delivery complaints",
+    "ratio": 6.645833333333333,
+    "text": "Delivery complaints: 11 of 32 sampled comments, 6.6 times the usual share"
+   }
+  ],
+  "check": "Check courier and order records for this campaign."
+ },
+ {
+  "post_id": "P2458",
+  "brand": "Brand B",
+  "platform": "TikTok",
+  "campaign": "Summer Lawn",
+  "content_type": "Influencer post",
+  "likes": 3542,
+  "comments": 690,
+  "shares": 67,
+  "views": 41783,
+  "q": 0.009699445986077172,
+  "why": [
+   {
+    "signal": "Price comments",
+    "ratio": 5.6855158730158735,
+    "text": "Price comments: 11 of 18 sampled comments, 5.7 times the usual share"
+   }
+  ],
+  "check": "Review the price shown and compare with similar suits."
+ },
+ {
+  "post_id": "P1060",
+  "brand": "Brand B",
+  "platform": "TikTok",
+  "campaign": "Eid Collection",
+  "content_type": "Eid campaign",
+  "likes": 4595,
+  "comments": 486,
+  "shares": 156,
+  "views": 72956,
+  "q": 0.014242285954234789,
+  "why": [
+   {
+    "signal": "Price comments",
+    "ratio": 4.443636363636364,
+    "text": "Price comments: 14 of 25 sampled comments, 4.4 times the usual share"
+   }
+  ],
+  "check": "Review the price shown and compare with similar suits."
+ },
+ {
+  "post_id": "P1348",
+  "brand": "Brand A",
+  "platform": "Instagram",
+  "campaign": "Everyday",
+  "content_type": "Reel",
+  "likes": 4577,
+  "comments": 116,
+  "shares": 136,
+  "views": 70321,
+  "q": 0.014753353015003372,
+  "why": [
+   {
+    "signal": "Availability comments",
+    "ratio": 4.365277777777778,
+    "text": "Availability comments: 14 of 24 sampled comments, 4.4 times the usual share"
+   }
+  ],
+  "check": "Check stock and restock dates."
+ },
+ {
+  "post_id": "P2937",
+  "brand": "Brand D",
+  "platform": "TikTok",
+  "campaign": "11.11 Sale",
+  "content_type": "Influencer post",
+  "likes": 759,
+  "comments": 28,
+  "shares": 21,
+  "views": 16484,
+  "q": 0.019142525578090656,
+  "why": [
+   {
+    "signal": "Availability comments",
+    "ratio": 3.705263157894737,
+    "text": "Availability comments: 16 of 25 sampled comments, 3.7 times the usual share"
+   }
+  ],
+  "check": "Check stock and restock dates."
+ },
+ {
+  "post_id": "P1714",
+  "brand": "Brand A",
+  "platform": "Instagram",
+  "campaign": "12.12 Sale",
+  "content_type": "Influencer post",
+  "likes": 2753,
+  "comments": 124,
+  "shares": null,
+  "views": 40762,
+  "q": 0.03078752735948889,
+  "why": [
+   {
+    "signal": "Availability comments",
+    "ratio": 3.6697247706422016,
+    "text": "Availability comments: 16 of 27 sampled comments, 3.7 times the usual share"
+   }
+  ],
+  "check": "Check stock and restock dates."
+ },
+ {
+  "post_id": "P0222",
+  "brand": "Brand C",
+  "platform": "Instagram",
+  "campaign": "Everyday",
+  "content_type": "Styling video",
+  "likes": 1479,
+  "comments": 104,
+  "shares": null,
+  "views": 27465,
+  "q": 0.03177319799215086,
+  "why": [
+   {
+    "signal": "Delivery complaints",
+    "ratio": 5.161290322580645,
+    "text": "Delivery complaints: 12 of 31 sampled comments, 5.2 times the usual share"
+   }
+  ],
+  "check": "Check courier and order records for this campaign."
+ },
+ {
+  "post_id": "P2995",
+  "brand": "Brand C",
+  "platform": "TikTok",
+  "campaign": "Everyday",
+  "content_type": "Styling video",
+  "likes": 12532,
+  "comments": 429,
+  "shares": 389,
+  "views": 337957,
+  "q": 0.0394066825112555,
+  "why": [
+   {
+    "signal": "Views",
+    "ratio": 8.449005829903179,
+    "text": "Views 8.4 times the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 6.6210596390996495,
+    "text": "Likes 6.6 times the expected level"
+   }
+  ],
+  "check": "Strong reach. Check if it was boosted. If not, reuse the idea."
+ },
+ {
+  "post_id": "P2319",
+  "brand": "Brand A",
+  "platform": "Facebook",
+  "campaign": "12.12 Sale",
+  "content_type": "Product photo",
+  "likes": 578,
+  "comments": 112,
+  "shares": 207,
+  "views": null,
+  "q": 0.04238599369890904,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 7.138495416052024,
+    "text": "Shares per like 7.1 times the expected level"
+   }
+  ],
+  "check": "People are passing this on. Find out why and test the idea again."
+ },
+ {
+  "post_id": "P0459",
+  "brand": "Brand A",
+  "platform": "Facebook",
+  "campaign": "Everyday",
+  "content_type": "Product photo",
+  "likes": 2718,
+  "comments": 227,
+  "shares": 139,
+  "views": null,
+  "q": 0.04702281126118883,
+  "why": [
+   {
+    "signal": "Delivery comments",
+    "ratio": 4.2106102911846826,
+    "text": "Delivery comments: 13 of 23 sampled comments, 4.2 times the usual share"
+   }
+  ],
+  "check": "Check courier and order records for this campaign."
+ },
+ {
+  "post_id": "P0274",
+  "brand": "Brand D",
+  "platform": "Instagram",
+  "campaign": "Eid Collection",
+  "content_type": "Eid campaign",
+  "likes": 6394,
+  "comments": 233,
+  "shares": 67,
+  "views": 185506,
+  "q": 0.04889586736460192,
+  "why": [
+   {
+    "signal": "Views",
+    "ratio": 8.166165878731443,
+    "text": "Views 8.2 times the expected level"
+   }
+  ],
+  "check": "Strong reach. Check if it was boosted. If not, reuse the idea."
+ },
+ {
+  "post_id": "P1016",
+  "brand": "Brand C",
+  "platform": "Instagram",
+  "campaign": "12.12 Sale",
+  "content_type": "Sale announcement",
+  "likes": 1858,
+  "comments": 462,
+  "shares": 186,
+  "views": 64178,
+  "q": 0.05220386549195046,
+  "why": [
+   {
+    "signal": "Price comments",
+    "ratio": 4.7021604938271615,
+    "text": "Price comments: 11 of 18 sampled comments, 4.7 times the usual share"
+   }
+  ],
+  "check": "Review the price shown and compare with similar suits."
+ },
+ {
+  "post_id": "P0686",
+  "brand": "Brand D",
+  "platform": "Facebook",
+  "campaign": "11.11 Sale",
+  "content_type": "Product photo",
+  "likes": 49,
+  "comments": 8,
+  "shares": 5,
+  "views": null,
+  "q": 0.05330541656540302,
+  "why": [
+   {
+    "signal": "Likes",
+    "ratio": 0.12123138764285955,
+    "text": "Likes only 12% of the expected level"
+   }
+  ],
+  "check": "Lower than similar posts. Check timing, caption and visibility."
+ },
+ {
+  "post_id": "P0507",
+  "brand": "Brand B",
+  "platform": "Facebook",
+  "campaign": "Everyday",
+  "content_type": "Styling video",
+  "likes": 772,
+  "comments": 30,
+  "shares": 487,
+  "views": 9706,
+  "q": 0.05507691275028175,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 6.851307306703715,
+    "text": "Shares per like 6.9 times the expected level"
+   }
+  ],
+  "check": "People are passing this on. Find out why and test the idea again."
+ },
+ {
+  "post_id": "P1223",
+  "brand": "Brand D",
+  "platform": "TikTok",
+  "campaign": "12.12 Sale",
+  "content_type": "Reel",
+  "likes": 5394,
+  "comments": 209,
+  "shares": 38,
+  "views": 93799,
+  "q": 0.05641624200561994,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 0.14666334147151244,
+    "text": "Shares per like only 15% of the expected level"
+   }
+  ],
+  "check": "Lower than similar posts. Check timing, caption and visibility."
+ },
+ {
+  "post_id": "P2900",
+  "brand": "Brand B",
+  "platform": "Instagram",
+  "campaign": "12.12 Sale",
+  "content_type": "Reel",
+  "likes": 6899,
+  "comments": 350,
+  "shares": 902,
+  "views": 88601,
+  "q": 0.06377973166538527,
+  "why": [
+   {
+    "signal": "Shares",
+    "ratio": 10.36635072343605,
+    "text": "Shares 10.4 times the expected level"
+   }
+  ],
+  "check": "People are passing this on. Find out why and test the idea again."
+ },
+ {
+  "post_id": "P2908",
+  "brand": "Brand A",
+  "platform": "Instagram",
+  "campaign": "Everyday",
+  "content_type": "Reel",
+  "likes": 302,
+  "comments": 42,
+  "shares": 27,
+  "views": 14880,
+  "q": 0.08519972815362557,
+  "why": [
+   {
+    "signal": "Likes",
+    "ratio": 0.13005912098139422,
+    "text": "Likes only 13% of the expected level"
+   }
+  ],
+  "check": "Lower than similar posts. Check timing, caption and visibility."
+ },
+ {
+  "post_id": "P2986",
+  "brand": "Brand A",
+  "platform": "Facebook",
+  "campaign": "Everyday",
+  "content_type": "Styling video",
+  "likes": 3219,
+  "comments": 328,
+  "shares": 207,
+  "views": 111535,
+  "q": 0.08600987436628818,
+  "why": [
+   {
+    "signal": "Price comments",
+    "ratio": 3.5221637866265967,
+    "text": "Price comments: 16 of 33 sampled comments, 3.5 times the usual share"
+   }
+  ],
+  "check": "Review the price shown and compare with similar suits."
+ },
+ {
+  "post_id": "P1401",
+  "brand": "Brand C",
+  "platform": "TikTok",
+  "campaign": "11.11 Sale",
+  "content_type": "Sale announcement",
+  "likes": 1553,
+  "comments": 241,
+  "shares": 53,
+  "views": 42104,
+  "q": 0.0917176529892562,
+  "why": [
+   {
+    "signal": "Price comments",
+    "ratio": 4.001111111111111,
+    "text": "Price comments: 13 of 25 sampled comments, 4.0 times the usual share"
+   }
+  ],
+  "check": "Review the price shown and compare with similar suits."
+ },
+ {
+  "post_id": "P2556",
+  "brand": "Brand A",
+  "platform": "Instagram",
+  "campaign": "Eid Collection",
+  "content_type": "Eid campaign",
+  "likes": 1298,
+  "comments": 331,
+  "shares": 133,
+  "views": 34594,
+  "q": 0.09329211688627193,
+  "why": [
+   {
+    "signal": "Price comments",
+    "ratio": 3.919763513513513,
+    "text": "Price comments: 14 of 32 sampled comments, 3.9 times the usual share"
+   }
+  ],
+  "check": "Review the price shown and compare with similar suits."
+ },
+ {
+  "post_id": "P0101",
+  "brand": "Brand D",
+  "platform": "Facebook",
+  "campaign": "Summer Lawn",
+  "content_type": "Styling video",
+  "likes": 3580,
+  "comments": 99,
+  "shares": 50,
+  "views": 69742,
+  "q": 0.09906599951270859,
+  "why": [
+   {
+    "signal": "Shares per like",
+    "ratio": 0.1588313296546885,
+    "text": "Shares per like only 16% of the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 6.70943629592229,
+    "text": "Likes 6.7 times the expected level"
+   },
+   {
+    "signal": "Views",
+    "ratio": 5.940597106638937,
+    "text": "Views 5.9 times the expected level"
+   }
+  ],
+  "check": "Strong reach. Check if it was boosted. If not, reuse the idea."
+ }
+]

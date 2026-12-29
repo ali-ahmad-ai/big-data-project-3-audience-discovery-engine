@@ -1,0 +1,42 @@
+{
+ "planted": 96,
+ "found": 67,
+ "correct": 64,
+ "precision": 0.9552238805970149,
+ "recall": 0.6666666666666666,
+ "kinds": {
+  "delivery complaints": 0.4375,
+  "likes surge": 0.6875,
+  "likes without comments": 1.0,
+  "price backlash": 0.5625,
+  "share surge": 0.6875,
+  "stock questions": 0.625
+ },
+ "group_match": 0.5265527261763522,
+ "group_match_busy": 0.7555633168996706,
+ "purity": 0.7546666666666667,
+ "biggest": 0.20133333333333334,
+ "fresh": [
+  {
+   "seed": 11,
+   "planted": 96,
+   "found": 80,
+   "recall": 0.8020833333333334,
+   "precision": 0.9625
+  },
+  {
+   "seed": 12,
+   "planted": 96,
+   "found": 72,
+   "recall": 0.7395833333333334,
+   "precision": 0.9861111111111112
+  },
+  {
+   "seed": 13,
+   "planted": 96,
+   "found": 84,
+   "recall": 0.8541666666666666,
+   "precision": 0.9761904761904762
+  }
+ ]
+}

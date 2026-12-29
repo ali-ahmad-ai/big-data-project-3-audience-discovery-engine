@@ -1,0 +1,59 @@
+# topic|sentiment|intent|language|phrase ; phrase ...   Written for this project. Not real comments.
+# Sentiment: + 0 -   Intent: R ready to buy, Q possible inquiry, C existing customer, N none
+# Slots: {i} item {c} city {k} colour {z} size {p} price {d} days
+Price|0|Q|en|Price please? ; How much is this? ; What is the price of this {i}? ; Can you share the rate? ; Kindly mention the price ; Cost of the {k} one? ; Is {p} the final price? ; pp? ; Please tell price in inbox ; What are the charges for 3 piece?
+Price|0|Q|ru|Price kya hai? ; Kitne ka hai ye {i}? ; Qeemat bata dein please ; Iska rate kia hai ; Yeh {k} wala kitne ka milega? ; Price btao bhai ; Ye {i} kitnay ka hai ; Total kitna banega? ; Qeemat likh diya karein post par ; Price inbox kar dein
+Price|0|Q|ur|قیمت کیا ہے؟ ; یہ {i} کتنے کا ہے؟ ; ریٹ بتا دیں پلیز ; اس کی قیمت بتائیں ; کتنے کا ملے گا؟ ; قیمت انباکس کر دیں
+Price|-|N|en|Too expensive ; This is so overpriced ; {p} for a lawn suit? No way ; Prices have gone crazy this year ; Not worth this much money ; Same {i} is cheaper in the market
+Price|-|N|ru|Price bohat zyada hai ; Bohat mehnga hai yaar ; Itna mehnga {i} kaun lega ; Qeemat kam karein please ; {p} ka lawn suit? loot rahe hain ; Bazar mein yehi sasta milta hai ; Rates dekh kar dil toot gaya ; Har saal price barha dete hain
+Price|-|N|ur|بہت مہنگا ہے ; قیمت بہت زیادہ ہے ; اتنا مہنگا سوٹ کون لے گا ; بازار میں یہی سستا ملتا ہے
+Discount|0|Q|en|Any discount on this {i}? ; When is the next sale? ; Is there a promo code? ; Will this be on sale for 11.11? ; Any offer if I buy two? ; Do you have a student discount? ; How much percent off? ; Is the sale available in stores also? ; Buy one get one offer hai?
+Discount|0|Q|ru|Koi discount hai is {i} par? ; Sale kab lagegi? ; Kitne percent off hai ; 11.11 par sale ayegi kya ; 2 suit lene par kuch kam karein ge? ; Discount code dein please ; Sale abhi chal rahi hai kya ; 12.12 ki offer kya hai ; Kuch riayat kar dein ; Sale kab tak hai
+Discount|0|Q|ur|کیا اس پر رعایت ہے؟ ; سیل کب لگے گی؟ ; کتنے فیصد آف ہے؟ ; ڈسکاؤنٹ کوڈ دے دیں ; سیل کب تک ہے؟ ; دو سوٹ پر کوئی آفر ہے؟
+Discount|-|N|ru|Sale ke naam par dhoka hai ; Pehle price barhate hain phir sale lagate hain ; Sale mein kuch acha bacha hi nahi ; Discount sirf dikhane ko hai ; Fake sale hai ye
+Discount|-|N|en|Fake sale, they raised the price first ; The discount code is not working ; Sale items are always out of stock ; Flat 50 was only on old stock ; Sale is just a drama
+Discount|+|R|en|Wow great sale, ordering now ; Best discount ever, I am buying two ; Finally a good offer
+Discount|+|R|ru|Zabardast sale hai abhi order karti hoon ; Kya offer hai maza agaya ; Itna acha discount, main to le rahi hoon
+Delivery|0|Q|en|Do you deliver to {c}? ; How many days for delivery? ; What are the delivery charges? ; Is delivery free? ; Can I get it before Eid? ; Is cash on delivery available? ; Do you ship outside Pakistan? ; How long will shipping take to {c}?
+Delivery|0|Q|ru|Delivery kitne din mein hogi? ; {c} mein delivery hai? ; Delivery charges kitne hain ; Eid se pehle mil jayega? ; Cash on delivery hai kya ; {c} kitne din mein pohanch jaye ga ; Free delivery hai kya ; Ghar tak deliver karte hain? ; Parcel kab tak milega
+Delivery|0|Q|ur|ڈیلیوری کتنے دن میں ہوگی؟ ; کیا {c} میں ڈیلیوری ہے؟ ; ڈیلیوری چارجز کتنے ہیں؟ ; عید سے پہلے مل جائے گا؟ ; کیش آن ڈیلیوری ہے؟
+Delivery|-|C|en|Ordered last week, still waiting ; My parcel has not arrived yet ; {d} days and no delivery ; Worst delivery service, nobody replies ; Tracking is not updating since {d} days ; You delivered the wrong {i} ; Order cancelled without telling me ; Courier never came to my address
+Delivery|-|C|ru|{d} din ho gaye order nahi aya ; Abhi tak parcel nahi mila ; Order kiye hue hafta ho gaya koi jawab nahi ; Delivery bohat late hai ; Ghalat {i} bhej diya hai ; Rider aya hi nahi aur order cancel kar diya ; Tracking number kaam nahi kar raha ; Mera order kahan hai? ; Paise le liye aur parcel nahi bheja
+Delivery|-|C|ur|ابھی تک پارسل نہیں ملا ; {d} دن ہو گئے آرڈر نہیں آیا ; ڈیلیوری بہت لیٹ ہے ; غلط سوٹ بھیج دیا ہے ; میرا آرڈر کہاں ہے؟
+Delivery|+|C|en|Received my order in 2 days, thank you ; Very fast delivery ; Parcel arrived on time and well packed
+Delivery|+|C|ru|Order do din mein mil gaya shukriya ; Delivery bohat fast thi ; Parcel time par mila, packing achi thi
+Availability|0|Q|en|Is this available in {c}? ; Is it still in stock? ; When will you restock this? ; Is this available in {k}? ; Any other colours in this design? ; Is the {k} one sold out? ; Do you have this in stores? ; Is this article available online?
+Availability|0|Q|ru|Ye {k} mein available hai? ; Stock mein hai kya ; Kab restock hoga ye {i} ; {c} mein mil jayega? ; Aur colors hain is design mein? ; {k} color mil sakta hai? ; Ye wala abhi mil raha hai? ; Is mein aur konse rang hain ; {k} mein hai kya ye
+Availability|0|Q|ur|کیا یہ {c} میں دستیاب ہے؟ ; یہ {k} رنگ میں ہے؟ ; کیا اسٹاک میں ہے؟ ; دوبارہ کب آئے گا؟ ; اور کون سے رنگ ہیں؟
+Availability|-|Q|en|Always sold out, so annoying ; Out of stock within one hour again ; Why show it if it is not available? ; Website says sold out every time
+Availability|-|Q|ru|Har dafa sold out hota hai ; Stock khatam ho jata hai har bar ; Jo pasand ata hai wohi available nahi hota ; Website par sab out of stock hai
+Size|0|Q|en|Do you have {z} size? ; What sizes are available? ; Can you share the size chart? ; Is there plus size? ; What is the shirt length? ; Do you have sizes for kids? ; Is {z} true to size?
+Size|0|Q|ru|{z} size mil jayega? ; Size chart bhej dein ; Is mein konsa size hai ; Bachon ka size hai kya ; Shirt ki length kitni hai ; Bari size mein hai? ; Size kya kya hain bata dein ; 10 saal ki bachi ka size milega ; Mota banda pehn sakta hai? size batayen
+Size|0|Q|ur|{z} سائز ہے؟ ; سائز چارٹ بھیج دیں ; کون سے سائز ہیں؟ ; بچوں کا سائز ملے گا؟ ; قمیض کی لمبائی کتنی ہے؟
+Size|-|C|en|The size was wrong, too small ; Sizes are never accurate ; {z} fits like a small, very disappointed ; Size chart on the website is wrong
+Size|-|C|ru|Size chota nikla ; Size sahi nahi tha bilkul ; {z} mangwaya tha bohat tight hai ; Waist ka size ghalat hai ; Size bara bhej diya wapas kaise karun
+Fabric & quality|0|Q|en|What is the fabric? ; Is this pure lawn or mixed? ; Is the dupatta chiffon? ; Is it stitched or unstitched? ; Will the colour fade after washing? ; Is the embroidery on the back also?
+Fabric & quality|0|Q|ru|Stuff kaisa hai? ; Fabric konsa hai ; Ye stitched hai ya unstitched ; Kapra pure lawn hai? ; Color to nahi utrega? ; Dupatta konse stuff ka hai ; Kapre ki quality kaisi hai ; Sila hua hai ye? ; Garmi mein pehn sakte hain?
+Fabric & quality|0|Q|ur|کپڑا کون سا ہے؟ ; یہ سلا ہوا ہے یا ان سلا؟ ; کیا یہ خالص لان ہے؟ ; رنگ تو نہیں اترے گا؟ ; کوالٹی کیسی ہے؟
+Fabric & quality|-|C|en|Poor quality, colour faded in one wash ; Fabric is so thin and see through ; Received a different print than the picture ; The stitching came out on day one ; Quality is not like before ; Total waste of money, bad stuff
+Fabric & quality|-|C|ru|Quality bilkul bakwas hai ; Kapra bohat patla hai ; Pehli dhulai mein color utar gaya ; Jo pic mein tha wo nahi mila ; Ghatiya quality hai paise zaya ; Silai kharab thi ; Fake cheez bhejte hain mat lena ; Pehle quality achi thi ab nahi rahi
+Fabric & quality|-|C|ur|کوالٹی بہت خراب ہے ; کپڑا بہت پتلا ہے ; ایک دھلائی میں رنگ اتر گیا ; تصویر جیسا نہیں تھا
+Fabric & quality|+|C|en|Fabric is so soft, loved it ; Quality is excellent as always ; Same as shown in the picture, very happy ; Best lawn quality this season
+Fabric & quality|+|C|ru|Quality bohat achi hai ; Kapra bohat naram aur acha hai ; Jaisa pic mein tha waisa hi mila ; Stuff zabardast hai ; Print aur kapra dono behtareen
+Fabric & quality|+|C|ur|کوالٹی بہت اچھی ہے ; کپڑا بہت نرم ہے ; جیسا تصویر میں تھا ویسا ہی ملا
+Purchase interest|+|R|en|I want this one ; How can I order? ; Please book this {i} for me ; I need the {k} one, inbox me details ; Send me the order link ; Just placed my order ; I will take two of these ; Adding to my cart right now
+Purchase interest|0|R|ru|Mujhe ye chahiye ; Order kaise karna hai ; Inbox me details send kar dein ; Mujhe {k} wala chahiye ; Main ne lena hai ye {i} ; Order karna hai please reply ; Do suit chahiye mujhe ; Ye mera book kar dein ; Kaise mangwa sakte hain ; Hum ne bhi mangwana hai
+Purchase interest|0|R|ur|مجھے یہ چاہیے ; آرڈر کیسے کرنا ہے؟ ; انباکس میں تفصیل بھیج دیں ; مجھے {k} والا چاہیے ; یہ سوٹ لینا ہے
+Store & contact|0|Q|en|Where is your shop? ; Do you have an outlet in {c}? ; What are the store timings? ; Please share your WhatsApp number ; Send the shop address ; Which mall is your store in?
+Store & contact|0|Q|ru|Apki shop kahan hai ; {c} mein shop hai? ; Dukan ka address bata dein ; Whatsapp number send karein ; Shop ki location kya hai ; {c} mein outlet kahan par hai ; Contact number dein please ; Konsi market mein dukan hai
+Store & contact|0|Q|ur|آپ کی دکان کہاں ہے؟ ; کیا {c} میں دکان ہے؟ ; واٹس ایپ نمبر بھیج دیں ; دکان کا پتہ بتا دیں
+Store & contact|-|C|en|Nobody answers your phone ; You never reply to messages ; Helpline is always busy
+Store & contact|-|C|ru|Koi phone nahi uthata ; Message ka jawab hi nahi dete ; Number band ja raha hai ; Inbox mein reply nahi karte ap log
+Praise|+|N|en|Very beautiful dress! ; So pretty ; Love this {k} colour ; Stunning design ; Gorgeous collection ; This is my favourite brand ; Wow ; Looks so elegant ; Amazing work, keep it up
+Praise|+|N|ru|Bohat khoobsurat hai ; Kya baat hai zabardast ; MashaAllah bohat pyara {i} ; Dil le gaya ye design ; Bohat pyari lag rahi hai ; Kamal ki collection hai ; Ye {k} rang bohat pyara hai ; Bohat acha laga ; Lajawab
+Praise|+|N|ur|بہت خوبصورت ہے ; ماشاءاللہ بہت پیارا ہے ; زبردست ڈیزائن ; کمال کی کلیکشن ہے ; بہت پیارا رنگ ہے
+Other|0|N|en|First comment ; @sana look at this ; Who is the model? ; Follow me back please ; Which song is this? ; Good morning everyone ; Hahaha ; Check my page for earning online
+Other|0|N|ru|Sana dekho ye ; Model kaun hai ; Ye gana konsa hai ; Kal bazar chalen ge ; Hahaha sahi baat hai ; Mera page follow karein ; Ammi se poochna parega ; Aj mausam acha hai ; Tum kab ayi thi yahan ; Bhai match kaun jeeta
+Other|0|N|ur|ثنا یہ دیکھو ; ماڈل کون ہے؟ ; آج موسم اچھا ہے ; امی سے پوچھوں گی
+Other|-|N|en|Boring ad again ; Please stop showing me this ; Not my style ; The model looks unhappy
+Other|-|N|ru|Bakwas ad hai ; Bar bar yehi ad ata hai ; Pasand nahi aya ; Design purana lag raha hai

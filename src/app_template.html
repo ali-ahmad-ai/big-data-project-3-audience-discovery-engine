@@ -1,4 +1,3 @@
-@@@ src/app_template.html
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Audience Discovery Engine</title>
@@ -81,11 +80,11 @@ function next(){const s=D.steps[+$("fb").value+1];$("nn").textContent=`${s.brand
  $("nl").innerHTML=s.cards.map((c,i)=>`<div class="box card"><span class="tag">${c.area}</span><span class="sub">${c.evidence} evidence</span><h3>${i+1}. ${esc(c.title)}</h3><dl><dt>Found</dt><dd>${esc(c.found)}</dd><dt>Do this</dt><dd>${esc(c.do)}</dd><dt>Who</dt><dd>${esc(c.team)}</dd><dt>Test it</dt><dd>${esc(c.test)}</dd>${c.reply?`<dt>Ready reply</dt><dd class="reply">${esc(c.reply)}</dd>`:""}</dl></div>`).join("")}
 // 6. the same reader as src/models.py
 const M=D.model,V=new Map(M.vocab.map((k,i)=>[k,i]));
-function norm(t){t=t.toLowerCase().replace(/ي/g,"ی").replace(/ك/g,"ک").replace(/[^a-z0-9?%\u0600-ۿ]+/g," ").replace(/([a-z\u0600-ۿ?])\1{2,}/g,"$1$1").replace(/[0-9]+/g,"0").replace(/([?؟%])/g," $1 ");return t.split(/\s+/).filter(Boolean)}
+function norm(t){t=t.toLowerCase().replace(/ي/g,"ی").replace(/ك/g,"ک").replace(/[^a-z0-9?%\u0600-\u06ff]+/g," ").replace(/([a-z\u0600-\u06ff?])\1{2,}/g,"$1$1").replace(/[0-9]+/g,"0").replace(/([?؟%])/g," $1 ");return t.split(/\s+/).filter(Boolean)}
 function read(text){const w=norm(text),c=new Map(),add=k=>c.set(k,(c.get(k)||0)+1);w.forEach((a,i)=>{add("w:"+a);if(i+1<w.length)add("p:"+a+" "+w[i+1]);new Set(M.ideas.filter(([x])=>a===x||(x.length>3&&a.startsWith(x))).map(x=>x[1])).forEach(k=>add("c:"+k));const s=[..."_"+a+"_"];for(const n of[2,3,4])for(let j=0;j+n<=s.length;j++)add(s.slice(j,j+n).join(""))});
  const f=[];let z=0;for(const[k,n]of c){const j=V.get(k);if(j!==undefined){const v=(1+Math.log(n))*M.idf[j]*(k.startsWith("c:")?2.5:1);f.push([j,v]);z+=v*v}}z=Math.sqrt(z)||1;const o={};
  for(const[h,m]of Object.entries(M.heads)){const s=m.b.map((b,k)=>b+f.reduce((a,[j,v])=>a+v/z*m.W[j][k]/100,0)),x=Math.max(...s),e=s.map(v=>Math.exp(v-x)),i=s.indexOf(x);o[h]=m.classes[i];if(h==="topic")o.sure=1/e.reduce((a,b)=>a+b)}
- if(/[\u0600-ۿ]/.test(text))o.language_type="Urdu";return o}
+ if(/[\u0600-\u06ff]/.test(text))o.language_type="Urdu";return o}
 function analyse(){const l=$("tx").value.split("\n").map(x=>x.trim()).filter(Boolean).slice(0,5000);if(!l.length){$("ts").innerHTML="Write a comment first.";$("tz").innerHTML=$("tr").innerHTML="";return}
  const r=l.map(x=>({x,...read(x)})),n=r.length,k=T.map(t=>[t,r.filter(q=>q.topic===t).length/n,r.filter(q=>q.topic===t&&q.sentiment==="Negative").length/n]),sh=f=>pc(r.filter(f).length/n),top=[...k].sort((a,b)=>b[1]-a[1])[0];bars("ts",k);
  $("tz").innerHTML=`<p>${num(n)} comments. The most common topic is <b>${top[0]}</b>.</p><p>Ready to buy: ${sh(q=>q.purchase_intent==="Ready to buy")}. Negative: ${sh(q=>q.sentiment==="Negative")}. Roman Urdu: ${sh(q=>q.language_type==="Roman Urdu")}.</p><p class="sub">The reader makes mistakes. On real comments it gets about ${Math.round(D.accuracy.real_topics.accuracy*10)} topics in 10 right. A star marks an unsure answer.</p>`;

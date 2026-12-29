@@ -1,0 +1,710 @@
+[
+ {
+  "brand": "All brands",
+  "comments": 23089,
+  "posts": 3000,
+  "price_complaints": 417,
+  "cards": [
+   {
+    "area": "Content",
+    "title": "Turn some product photos into reels",
+    "found": "Reels get 1.22 times the expected attention and product photos get 0.78 (694 and 866 posts).",
+    "do": "Move about 2 in every 10 product photo slots to reels for one month.",
+    "team": "Content team",
+    "test": "Post the same suits in both formats on the same weekdays, at least 20 pairs. Compare likes plus comments.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.95
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Prepare delivery before 11.11",
+    "found": "Delivery is 16% of comments on 11.11 posts and 13% on others (1.2 times).",
+    "do": "Agree extra courier capacity and post honest delivery dates in the sale announcement.",
+    "team": "Operations",
+    "test": "Show a delivery date on half of the 11.11 posts. Compare delivery questions.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.69
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Look into the unusual posts",
+    "found": "67 posts differ clearly from similar posts. The first to check is P1668: comments per like only 2% of the expected level.",
+    "do": "Open the Unusual posts page and check the reason for each one before using its numbers in a report.",
+    "team": "Marketing analyst",
+    "test": "Leave these posts out and see if your conclusions stay the same.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.5
+   },
+   {
+    "area": "Promotions",
+    "title": "Make an early offer for bargain hunters",
+    "found": "19% of regular commenters are discount-focused. Only 7% of their comments show they are ready to buy. Sale posts bring 1.6 times more discount questions.",
+    "do": "Give them 24-hour early access or a 2-suit offer, instead of cutting prices for everyone.",
+    "team": "Marketing manager",
+    "test": "Send the offer to half of this group. Compare orders and profit, not only clicks.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.46
+   },
+   {
+    "area": "Customer service",
+    "title": "Answer ready buyers first",
+    "found": "2,412 comments (10%) say \"I want this\" or \"how do I order\".",
+    "do": "Filter these comments every day and send the order link within one hour.",
+    "team": "Social media team",
+    "test": "Record reply time and orders for each comment for two weeks.",
+    "reply": "Ji zaroor! Order link inbox kar diya hai. Size aur city bata dein, shukriya.",
+    "evidence": "Strong",
+    "priority": 4.39
+   },
+   {
+    "area": "Content",
+    "title": "Use styling videos to reach new people",
+    "found": "Styling videos are shared 1.68 times as much as expected, the highest of all types.",
+    "do": "Show 3 ways to wear one suit and ask viewers to send it to a friend.",
+    "team": "Content team",
+    "test": "Post 10 with the request to share and 10 without. Compare shares per view.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.15
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Test a size guide in Eid posts",
+    "found": "Size questions are 1.3 times more common in the Eid Collection.",
+    "do": "Add a size guide reel in the first week of the Eid campaign.",
+    "team": "Content team",
+    "test": "Show it on half of the Eid posts. You need about 1,854 comments in each half.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 3.81
+   },
+   {
+    "area": "Customer service",
+    "title": "Show the shop address clearly",
+    "found": "On a real Pakistani dress page, 23% of 117 labelled comments asked where the shop is or how to contact it, the most common need there.",
+    "do": "Put address, timing and WhatsApp number in the profile and in a pinned post.",
+    "team": "Social media team",
+    "test": "Count shop questions two weeks before and after.",
+    "reply": "Hamari shop ____ mein hai. Timing 11 se 10 baje tak. WhatsApp: ____",
+    "evidence": "Good",
+    "priority": 3.2
+   },
+   {
+    "area": "Content",
+    "title": "Write the price in every caption",
+    "found": "11% of comments only ask for the price (2,445 of 23,089, 95% range 10% to 11%). It is 1.5 times more common on product photos.",
+    "do": "Put price, pieces and sizes in the first line of the caption.",
+    "team": "Social media team",
+    "test": "Put the price on half of the new posts. To see a drop of a quarter you need about 1,880 comments in each half.",
+    "reply": "Is suit ki price Rs. ____ hai. Order ke liye link bio mein hai. Shukriya!",
+    "evidence": "Strong",
+    "priority": 3.18
+   },
+   {
+    "area": "Promotions",
+    "title": "Stock more black and plan ads by city",
+    "found": "Black is 34% of all colour requests (378 of 1128). Lahore is the city named most often (199).",
+    "do": "Check black stock before each campaign and show delivery time for Lahore.",
+    "team": "Merchandising",
+    "test": "Compare sell-out time by colour in the next drop.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 3.11
+   },
+   {
+    "area": "Customer service",
+    "title": "Reply in the customer's own language",
+    "found": "50% of comments are in Roman Urdu and 8% in Urdu script.",
+    "do": "Keep ready replies in Roman Urdu, Urdu and English.",
+    "team": "Customer service",
+    "test": "Compare follow-up questions after Roman Urdu and English replies.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 2.39
+   }
+  ]
+ },
+ {
+  "brand": "Brand A",
+  "comments": 5899,
+  "posts": 763,
+  "price_complaints": 117,
+  "cards": [
+   {
+    "area": "Content",
+    "title": "Turn some product photos into reels",
+    "found": "Reels get 1.18 times the expected attention and product photos get 0.78 (171 and 218 posts).",
+    "do": "Move about 2 in every 10 product photo slots to reels for one month.",
+    "team": "Content team",
+    "test": "Post the same suits in both formats on the same weekdays, at least 20 pairs. Compare likes plus comments.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.78
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Prepare delivery before 11.11",
+    "found": "Delivery is 16% of comments on 11.11 posts and 13% on others (1.2 times).",
+    "do": "Agree extra courier capacity and post honest delivery dates in the sale announcement.",
+    "team": "Operations",
+    "test": "Show a delivery date on half of the 11.11 posts. Compare delivery questions.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.69
+   },
+   {
+    "area": "Promotions",
+    "title": "Make an early offer for bargain hunters",
+    "found": "19% of regular commenters are discount-focused. Only 7% of their comments show they are ready to buy. Sale posts bring 1.6 times more discount questions.",
+    "do": "Give them 24-hour early access or a 2-suit offer, instead of cutting prices for everyone.",
+    "team": "Marketing manager",
+    "test": "Send the offer to half of this group. Compare orders and profit, not only clicks.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.6
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Look into the unusual posts",
+    "found": "17 posts differ clearly from similar posts. The first to check is P1668: comments per like only 2% of the expected level.",
+    "do": "Open the Unusual posts page and check the reason for each one before using its numbers in a report.",
+    "team": "Marketing analyst",
+    "test": "Leave these posts out and see if your conclusions stay the same.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.5
+   },
+   {
+    "area": "Customer service",
+    "title": "Answer ready buyers first",
+    "found": "553 comments (9%) say \"I want this\" or \"how do I order\".",
+    "do": "Filter these comments every day and send the order link within one hour.",
+    "team": "Social media team",
+    "test": "Record reply time and orders for each comment for two weeks.",
+    "reply": "Ji zaroor! Order link inbox kar diya hai. Size aur city bata dein, shukriya.",
+    "evidence": "Strong",
+    "priority": 3.94
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Test a size guide in Eid posts",
+    "found": "Size questions are 1.3 times more common in the Eid Collection.",
+    "do": "Add a size guide reel in the first week of the Eid campaign.",
+    "team": "Content team",
+    "test": "Show it on half of the Eid posts. You need about 1,854 comments in each half.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 3.81
+   },
+   {
+    "area": "Content",
+    "title": "Write the price in every caption",
+    "found": "11% of comments only ask for the price (630 of 5,899, 95% range 10% to 11%). It is 1.5 times more common on product photos.",
+    "do": "Put price, pieces and sizes in the first line of the caption.",
+    "team": "Social media team",
+    "test": "Put the price on half of the new posts. To see a drop of a quarter you need about 1,863 comments in each half.",
+    "reply": "Is suit ki price Rs. ____ hai. Order ke liye link bio mein hai. Shukriya!",
+    "evidence": "Strong",
+    "priority": 3.2
+   },
+   {
+    "area": "Promotions",
+    "title": "Stock more black and plan ads by city",
+    "found": "Black is 31% of all colour requests (92 of 295). Lahore is the city named most often (60).",
+    "do": "Check black stock before each campaign and show delivery time for Lahore.",
+    "team": "Merchandising",
+    "test": "Compare sell-out time by colour in the next drop.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 3.04
+   },
+   {
+    "area": "Customer service",
+    "title": "Reply in the customer's own language",
+    "found": "50% of comments are in Roman Urdu and 9% in Urdu script.",
+    "do": "Keep ready replies in Roman Urdu, Urdu and English.",
+    "team": "Customer service",
+    "test": "Compare follow-up questions after Roman Urdu and English replies.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 2.4
+   }
+  ]
+ },
+ {
+  "brand": "Brand B",
+  "comments": 5481,
+  "posts": 708,
+  "price_complaints": 96,
+  "cards": [
+   {
+    "area": "Customer service",
+    "title": "Add a size chart to every post",
+    "found": "13% of Brand B comments are about size, against 8% for the other brands (1.6 times). 14% of them are complaints.",
+    "do": "Put a size chart in cm as the second picture and pin it in the comments.",
+    "team": "Product and social media team",
+    "test": "Add the chart to half of the new posts. Compare the share of size questions.",
+    "reply": "Size chart is post ki doosri picture mein hai. Apna size batayen, hum madad karte hain.",
+    "evidence": "Strong",
+    "priority": 5.9
+   },
+   {
+    "area": "Content",
+    "title": "Turn some product photos into influencer posts",
+    "found": "Influencer posts get 1.17 times the expected attention and product photos get 0.76 (67 and 217 posts).",
+    "do": "Move about 2 in every 10 product photo slots to influencer posts for one month.",
+    "team": "Content team",
+    "test": "Post the same suits in both formats on the same weekdays, at least 20 pairs. Compare likes plus comments.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.85
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Prepare delivery before 11.11",
+    "found": "Delivery is 16% of comments on 11.11 posts and 13% on others (1.2 times).",
+    "do": "Agree extra courier capacity and post honest delivery dates in the sale announcement.",
+    "team": "Operations",
+    "test": "Show a delivery date on half of the 11.11 posts. Compare delivery questions.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.69
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Look into the unusual posts",
+    "found": "16 posts differ clearly from similar posts. The first to check is P1580: comments per like only 3% of the expected level.",
+    "do": "Open the Unusual posts page and check the reason for each one before using its numbers in a report.",
+    "team": "Marketing analyst",
+    "test": "Leave these posts out and see if your conclusions stay the same.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.5
+   },
+   {
+    "area": "Promotions",
+    "title": "Make an early offer for bargain hunters",
+    "found": "19% of regular commenters are discount-focused. Only 7% of their comments show they are ready to buy. Sale posts bring 1.6 times more discount questions.",
+    "do": "Give them 24-hour early access or a 2-suit offer, instead of cutting prices for everyone.",
+    "team": "Marketing manager",
+    "test": "Send the offer to half of this group. Compare orders and profit, not only clicks.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.45
+   },
+   {
+    "area": "Customer service",
+    "title": "Answer ready buyers first",
+    "found": "551 comments (10%) say \"I want this\" or \"how do I order\".",
+    "do": "Filter these comments every day and send the order link within one hour.",
+    "team": "Social media team",
+    "test": "Record reply time and orders for each comment for two weeks.",
+    "reply": "Ji zaroor! Order link inbox kar diya hai. Size aur city bata dein, shukriya.",
+    "evidence": "Strong",
+    "priority": 4.22
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Test a size guide in Eid posts",
+    "found": "Size questions are 1.3 times more common in the Eid Collection.",
+    "do": "Add a size guide reel in the first week of the Eid campaign.",
+    "team": "Content team",
+    "test": "Show it on half of the Eid posts. You need about 1,854 comments in each half.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 3.81
+   },
+   {
+    "area": "Promotions",
+    "title": "Stock more black and plan ads by city",
+    "found": "Black is 36% of all colour requests (92 of 258). Karachi is the city named most often (53).",
+    "do": "Check black stock before each campaign and show delivery time for Karachi.",
+    "team": "Merchandising",
+    "test": "Compare sell-out time by colour in the next drop.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 3.17
+   },
+   {
+    "area": "Content",
+    "title": "Write the price in every caption",
+    "found": "10% of comments only ask for the price (558 of 5,481, 95% range 9% to 11%). It is 1.5 times more common on product photos.",
+    "do": "Put price, pieces and sizes in the first line of the caption.",
+    "team": "Social media team",
+    "test": "Put the price on half of the new posts. To see a drop of a quarter you need about 1,963 comments in each half.",
+    "reply": "Is suit ki price Rs. ____ hai. Order ke liye link bio mein hai. Shukriya!",
+    "evidence": "Strong",
+    "priority": 3.05
+   },
+   {
+    "area": "Customer service",
+    "title": "Reply in the customer's own language",
+    "found": "50% of comments are in Roman Urdu and 8% in Urdu script.",
+    "do": "Keep ready replies in Roman Urdu, Urdu and English.",
+    "team": "Customer service",
+    "test": "Compare follow-up questions after Roman Urdu and English replies.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 2.39
+   }
+  ]
+ },
+ {
+  "brand": "Brand C",
+  "comments": 4707,
+  "posts": 615,
+  "price_complaints": 95,
+  "cards": [
+   {
+    "area": "Customer service",
+    "title": "Fix delivery before spending more on ads",
+    "found": "17% of Brand C comments are about delivery, against 12% for the other brands (1.4 times). 38% of them are complaints.",
+    "do": "Give a delivery date at checkout and answer every late-order comment the same day.",
+    "team": "Customer service and courier manager",
+    "test": "Send a tracking message to half of the orders for two weeks. Compare delivery complaints.",
+    "reply": "Maazrat! Apna order number inbox kar dein, hum aaj hi check kar ke batate hain.",
+    "evidence": "Strong",
+    "priority": 5.11
+   },
+   {
+    "area": "Customer service",
+    "title": "Answer ready buyers first",
+    "found": "555 comments (12%) say \"I want this\" or \"how do I order\".",
+    "do": "Filter these comments every day and send the order link within one hour.",
+    "team": "Social media team",
+    "test": "Record reply time and orders for each comment for two weeks.",
+    "reply": "Ji zaroor! Order link inbox kar diya hai. Size aur city bata dein, shukriya.",
+    "evidence": "Strong",
+    "priority": 4.95
+   },
+   {
+    "area": "Content",
+    "title": "Turn some product photos into reels",
+    "found": "Reels get 1.26 times the expected attention and product photos get 0.83 (139 and 171 posts).",
+    "do": "Move about 2 in every 10 product photo slots to reels for one month.",
+    "team": "Content team",
+    "test": "Post the same suits in both formats on the same weekdays, at least 20 pairs. Compare likes plus comments.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.8
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Prepare delivery before 11.11",
+    "found": "Delivery is 16% of comments on 11.11 posts and 13% on others (1.2 times).",
+    "do": "Agree extra courier capacity and post honest delivery dates in the sale announcement.",
+    "team": "Operations",
+    "test": "Show a delivery date on half of the 11.11 posts. Compare delivery questions.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.69
+   },
+   {
+    "area": "Promotions",
+    "title": "Make an early offer for bargain hunters",
+    "found": "19% of regular commenters are discount-focused. Only 7% of their comments show they are ready to buy. Sale posts bring 1.6 times more discount questions.",
+    "do": "Give them 24-hour early access or a 2-suit offer, instead of cutting prices for everyone.",
+    "team": "Marketing manager",
+    "test": "Send the offer to half of this group. Compare orders and profit, not only clicks.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.58
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Look into the unusual posts",
+    "found": "12 posts differ clearly from similar posts. The first to check is P1152: comments per like only 3% of the expected level.",
+    "do": "Open the Unusual posts page and check the reason for each one before using its numbers in a report.",
+    "team": "Marketing analyst",
+    "test": "Leave these posts out and see if your conclusions stay the same.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.5
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Test a size guide in Eid posts",
+    "found": "Size questions are 1.3 times more common in the Eid Collection.",
+    "do": "Add a size guide reel in the first week of the Eid campaign.",
+    "team": "Content team",
+    "test": "Show it on half of the Eid posts. You need about 1,854 comments in each half.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 3.81
+   },
+   {
+    "area": "Promotions",
+    "title": "Stock more black and plan ads by city",
+    "found": "Black is 34% of all colour requests (76 of 223). Lahore is the city named most often (41).",
+    "do": "Check black stock before each campaign and show delivery time for Lahore.",
+    "team": "Merchandising",
+    "test": "Compare sell-out time by colour in the next drop.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 3.12
+   },
+   {
+    "area": "Content",
+    "title": "Write the price in every caption",
+    "found": "10% of comments only ask for the price (478 of 4,707, 95% range 9% to 11%). It is 1.5 times more common on product photos.",
+    "do": "Put price, pieces and sizes in the first line of the caption.",
+    "team": "Social media team",
+    "test": "Put the price on half of the new posts. To see a drop of a quarter you need about 1,969 comments in each half.",
+    "reply": "Is suit ki price Rs. ____ hai. Order ke liye link bio mein hai. Shukriya!",
+    "evidence": "Strong",
+    "priority": 3.05
+   },
+   {
+    "area": "Customer service",
+    "title": "Reply in the customer's own language",
+    "found": "49% of comments are in Roman Urdu and 8% in Urdu script.",
+    "do": "Keep ready replies in Roman Urdu, Urdu and English.",
+    "team": "Customer service",
+    "test": "Compare follow-up questions after Roman Urdu and English replies.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 2.35
+   }
+  ]
+ },
+ {
+  "brand": "Brand D",
+  "comments": 3976,
+  "posts": 512,
+  "price_complaints": 61,
+  "cards": [
+   {
+    "area": "Customer service",
+    "title": "Make the shops easy to find",
+    "found": "8% of Brand D comments are about store & contact, against 5% for the other brands (1.8 times). 17% of them are complaints.",
+    "do": "Add shop address, timing and WhatsApp to the profile and a pinned post.",
+    "team": "Social media team",
+    "test": "Compare the share of shop questions two weeks before and after.",
+    "reply": "Hamari shop ____ mein hai. Timing 11 se 10 baje tak. WhatsApp: ____",
+    "evidence": "Strong",
+    "priority": 6.31
+   },
+   {
+    "area": "Content",
+    "title": "Turn some product photos into reels",
+    "found": "Reels get 1.36 times the expected attention and product photos get 0.72 (127 and 149 posts).",
+    "do": "Move about 2 in every 10 product photo slots to reels for one month.",
+    "team": "Content team",
+    "test": "Post the same suits in both formats on the same weekdays, at least 20 pairs. Compare likes plus comments.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 5.78
+   },
+   {
+    "area": "Promotions",
+    "title": "Make an early offer for bargain hunters",
+    "found": "20% of regular commenters are discount-focused. Only 7% of their comments show they are ready to buy. Sale posts bring 1.6 times more discount questions.",
+    "do": "Give them 24-hour early access or a 2-suit offer, instead of cutting prices for everyone.",
+    "team": "Marketing manager",
+    "test": "Send the offer to half of this group. Compare orders and profit, not only clicks.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.79
+   },
+   {
+    "area": "Customer service",
+    "title": "Answer ready buyers first",
+    "found": "445 comments (11%) say \"I want this\" or \"how do I order\".",
+    "do": "Filter these comments every day and send the order link within one hour.",
+    "team": "Social media team",
+    "test": "Record reply time and orders for each comment for two weeks.",
+    "reply": "Ji zaroor! Order link inbox kar diya hai. Size aur city bata dein, shukriya.",
+    "evidence": "Strong",
+    "priority": 4.7
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Prepare delivery before 11.11",
+    "found": "Delivery is 16% of comments on 11.11 posts and 13% on others (1.2 times).",
+    "do": "Agree extra courier capacity and post honest delivery dates in the sale announcement.",
+    "team": "Operations",
+    "test": "Show a delivery date on half of the 11.11 posts. Compare delivery questions.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.69
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Look into the unusual posts",
+    "found": "14 posts differ clearly from similar posts. The first to check is P0936: comments per like only 2% of the expected level.",
+    "do": "Open the Unusual posts page and check the reason for each one before using its numbers in a report.",
+    "team": "Marketing analyst",
+    "test": "Leave these posts out and see if your conclusions stay the same.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.5
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Test a size guide in Eid posts",
+    "found": "Size questions are 1.3 times more common in the Eid Collection.",
+    "do": "Add a size guide reel in the first week of the Eid campaign.",
+    "team": "Content team",
+    "test": "Show it on half of the Eid posts. You need about 1,854 comments in each half.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 3.81
+   },
+   {
+    "area": "Content",
+    "title": "Write the price in every caption",
+    "found": "11% of comments only ask for the price (443 of 3,976, 95% range 10% to 12%). It is 1.5 times more common on product photos.",
+    "do": "Put price, pieces and sizes in the first line of the caption.",
+    "team": "Social media team",
+    "test": "Put the price on half of the new posts. To see a drop of a quarter you need about 1,777 comments in each half.",
+    "reply": "Is suit ki price Rs. ____ hai. Order ke liye link bio mein hai. Shukriya!",
+    "evidence": "Strong",
+    "priority": 3.34
+   },
+   {
+    "area": "Promotions",
+    "title": "Stock more black and plan ads by city",
+    "found": "Black is 32% of all colour requests (63 of 199). Lahore is the city named most often (31).",
+    "do": "Check black stock before each campaign and show delivery time for Lahore.",
+    "team": "Merchandising",
+    "test": "Compare sell-out time by colour in the next drop.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 3.05
+   },
+   {
+    "area": "Customer service",
+    "title": "Reply in the customer's own language",
+    "found": "52% of comments are in Roman Urdu and 8% in Urdu script.",
+    "do": "Keep ready replies in Roman Urdu, Urdu and English.",
+    "team": "Customer service",
+    "test": "Compare follow-up questions after Roman Urdu and English replies.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 2.48
+   }
+  ]
+ },
+ {
+  "brand": "Brand E",
+  "comments": 3026,
+  "posts": 402,
+  "price_complaints": 48,
+  "cards": [
+   {
+    "area": "Customer service",
+    "title": "Answer quality worries openly",
+    "found": "16% of Brand E comments are about fabric & quality, against 9% for the other brands (1.8 times). 40% of them are complaints.",
+    "do": "Show a wash test and a close-up video, and check the batches named in complaints.",
+    "team": "Quality team",
+    "test": "Add fabric details to half of the product posts. Compare quality comments.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 6.39
+   },
+   {
+    "area": "Content",
+    "title": "Turn some product photos into influencer posts",
+    "found": "Influencer posts get 1.41 times the expected attention and product photos get 0.76 (46 and 111 posts).",
+    "do": "Move about 2 in every 10 product photo slots to influencer posts for one month.",
+    "team": "Content team",
+    "test": "Post the same suits in both formats on the same weekdays, at least 20 pairs. Compare likes plus comments.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 5.65
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Prepare delivery before 11.11",
+    "found": "Delivery is 16% of comments on 11.11 posts and 13% on others (1.2 times).",
+    "do": "Agree extra courier capacity and post honest delivery dates in the sale announcement.",
+    "team": "Operations",
+    "test": "Show a delivery date on half of the 11.11 posts. Compare delivery questions.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.69
+   },
+   {
+    "area": "Promotions",
+    "title": "Make an early offer for bargain hunters",
+    "found": "19% of regular commenters are discount-focused. Only 7% of their comments show they are ready to buy. Sale posts bring 1.6 times more discount questions.",
+    "do": "Give them 24-hour early access or a 2-suit offer, instead of cutting prices for everyone.",
+    "team": "Marketing manager",
+    "test": "Send the offer to half of this group. Compare orders and profit, not only clicks.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.63
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Look into the unusual posts",
+    "found": "8 posts differ clearly from similar posts. The first to check is P0989: comments per like only 3% of the expected level.",
+    "do": "Open the Unusual posts page and check the reason for each one before using its numbers in a report.",
+    "team": "Marketing analyst",
+    "test": "Leave these posts out and see if your conclusions stay the same.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 4.5
+   },
+   {
+    "area": "Customer service",
+    "title": "Answer ready buyers first",
+    "found": "308 comments (10%) say \"I want this\" or \"how do I order\".",
+    "do": "Filter these comments every day and send the order link within one hour.",
+    "team": "Social media team",
+    "test": "Record reply time and orders for each comment for two weeks.",
+    "reply": "Ji zaroor! Order link inbox kar diya hai. Size aur city bata dein, shukriya.",
+    "evidence": "Strong",
+    "priority": 4.27
+   },
+   {
+    "area": "Campaign testing",
+    "title": "Test a size guide in Eid posts",
+    "found": "Size questions are 1.3 times more common in the Eid Collection.",
+    "do": "Add a size guide reel in the first week of the Eid campaign.",
+    "team": "Content team",
+    "test": "Show it on half of the Eid posts. You need about 1,854 comments in each half.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 3.81
+   },
+   {
+    "area": "Content",
+    "title": "Write the price in every caption",
+    "found": "11% of comments only ask for the price (336 of 3,026, 95% range 10% to 12%). It is 1.5 times more common on product photos.",
+    "do": "Put price, pieces and sizes in the first line of the caption.",
+    "team": "Social media team",
+    "test": "Put the price on half of the new posts. To see a drop of a quarter you need about 1,784 comments in each half.",
+    "reply": "Is suit ki price Rs. ____ hai. Order ke liye link bio mein hai. Shukriya!",
+    "evidence": "Strong",
+    "priority": 3.33
+   },
+   {
+    "area": "Promotions",
+    "title": "Stock more black and plan ads by city",
+    "found": "Black is 36% of all colour requests (55 of 153). Lahore is the city named most often (19).",
+    "do": "Check black stock before each campaign and show delivery time for Lahore.",
+    "team": "Merchandising",
+    "test": "Compare sell-out time by colour in the next drop.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 3.18
+   },
+   {
+    "area": "Customer service",
+    "title": "Reply in the customer's own language",
+    "found": "48% of comments are in Roman Urdu and 8% in Urdu script.",
+    "do": "Keep ready replies in Roman Urdu, Urdu and English.",
+    "team": "Customer service",
+    "test": "Compare follow-up questions after Roman Urdu and English replies.",
+    "reply": null,
+    "evidence": "Strong",
+    "priority": 2.3
+   }
+  ]
+ }
+]

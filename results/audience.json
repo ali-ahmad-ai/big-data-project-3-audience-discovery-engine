@@ -1,0 +1,284 @@
+{
+ "groups": [
+  {
+   "group": 3,
+   "name": "Discount-focused commenters",
+   "people": 557,
+   "share": 0.18566666666666667,
+   "comments": 3983,
+   "topics": {
+    "Price": 0.1908,
+    "Discount": 0.4155,
+    "Delivery": 0.063,
+    "Availability": 0.0854,
+    "Size": 0.0339,
+    "Fabric & quality": 0.0309,
+    "Purchase interest": 0.0439,
+    "Store & contact": 0.0402,
+    "Praise": 0.0507,
+    "Other": 0.0457
+   },
+   "negative": 0.12754205372834546,
+   "ready": 0.07155410494602059,
+   "customers": 0.055234747677629925,
+   "languages": {
+    "Roman Urdu": 0.512,
+    "English": 0.433,
+    "Urdu": 0.056
+   },
+   "brands": {
+    "Brand A": 372,
+    "Brand B": 360,
+    "Brand C": 338,
+    "Brand D": 321,
+    "Brand E": 264
+   },
+   "examples": [
+    "Discount sirf dikhane ko ha",
+    "discount sirf dikhane ko ha",
+    "sale items are always out of stock ???",
+    "discount code dein plz"
+   ]
+  },
+  {
+   "group": 0,
+   "name": "Delivery-concerned shoppers",
+   "people": 528,
+   "share": 0.176,
+   "comments": 3778,
+   "topics": {
+    "Price": 0.0844,
+    "Discount": 0.0339,
+    "Delivery": 0.4198,
+    "Availability": 0.1048,
+    "Size": 0.0405,
+    "Fabric & quality": 0.0577,
+    "Purchase interest": 0.0913,
+    "Store & contact": 0.0873,
+    "Praise": 0.0365,
+    "Other": 0.0437
+   },
+   "negative": 0.276071995764955,
+   "ready": 0.10005293806246691,
+   "customers": 0.25410269984118583,
+   "languages": {
+    "Roman Urdu": 0.493,
+    "English": 0.416,
+    "Urdu": 0.091
+   },
+   "brands": {
+    "Brand A": 339,
+    "Brand B": 338,
+    "Brand C": 325,
+    "Brand D": 307,
+    "Brand E": 228
+   },
+   "examples": [
+    "what are the delivery chages?",
+    "انباکس میں تفصیل بھیج دیں",
+    "Is cash on dilivery available",
+    "abhi tak parcel nhi mila ???"
+   ]
+  },
+  {
+   "group": 4,
+   "name": "Admirers",
+   "people": 508,
+   "share": 0.16933333333333334,
+   "comments": 3627,
+   "topics": {
+    "Price": 0.0499,
+    "Discount": 0.0256,
+    "Delivery": 0.0383,
+    "Availability": 0.1086,
+    "Size": 0.0127,
+    "Fabric & quality": 0.048,
+    "Purchase interest": 0.0507,
+    "Store & contact": 0.0212,
+    "Praise": 0.4921,
+    "Other": 0.1527
+   },
+   "negative": 0.10063413289219741,
+   "ready": 0.04935208161014613,
+   "customers": 0.06424041907912875,
+   "languages": {
+    "Roman Urdu": 0.493,
+    "English": 0.42,
+    "Urdu": 0.087
+   },
+   "brands": {
+    "Brand A": 325,
+    "Brand B": 334,
+    "Brand C": 291,
+    "Brand D": 258,
+    "Brand E": 221
+   },
+   "examples": [
+    "kamal ki collection he",
+    "kamal ki collection hai ???",
+    "so pretty 🙏",
+    "gorgeous collection 😍"
+   ]
+  },
+  {
+   "group": 5,
+   "name": "Size checkers",
+   "people": 486,
+   "share": 0.162,
+   "comments": 3403,
+   "topics": {
+    "Price": 0.1128,
+    "Discount": 0.0226,
+    "Delivery": 0.0688,
+    "Availability": 0.2251,
+    "Size": 0.3147,
+    "Fabric & quality": 0.0926,
+    "Purchase interest": 0.0432,
+    "Store & contact": 0.0485,
+    "Praise": 0.0385,
+    "Other": 0.0332
+   },
+   "negative": 0.17631501616220982,
+   "ready": 0.04701733764325595,
+   "customers": 0.12870996179841315,
+   "languages": {
+    "Roman Urdu": 0.533,
+    "English": 0.402,
+    "Urdu": 0.065
+   },
+   "brands": {
+    "Brand A": 325,
+    "Brand B": 334,
+    "Brand C": 274,
+    "Brand D": 251,
+    "Brand E": 213
+   },
+   "examples": [
+    "Bachon ka size h kya",
+    "what sizes are available?",
+    "saiz chart on the website is wrong 😍",
+    "کون سے سائز ہیں؟"
+   ]
+  },
+  {
+   "group": 1,
+   "name": "Ready buyers",
+   "people": 472,
+   "share": 0.15733333333333333,
+   "comments": 3361,
+   "topics": {
+    "Price": 0.1892,
+    "Discount": 0.0446,
+    "Delivery": 0.0967,
+    "Availability": 0.1065,
+    "Size": 0.0711,
+    "Fabric & quality": 0.0431,
+    "Purchase interest": 0.3082,
+    "Store & contact": 0.0902,
+    "Praise": 0.0259,
+    "Other": 0.0244
+   },
+   "negative": 0.1496578399285927,
+   "ready": 0.31627491817911335,
+   "customers": 0.09253198452841416,
+   "languages": {
+    "Roman Urdu": 0.522,
+    "English": 0.41,
+    "Urdu": 0.068
+   },
+   "brands": {
+    "Brand A": 301,
+    "Brand B": 290,
+    "Brand C": 302,
+    "Brand D": 255,
+    "Brand E": 232
+   },
+   "examples": [
+    "oder kiye hue hafta ho gaya koi jawab nahi",
+    "order karna ha please rely",
+    "pls book this suit for me 🙏",
+    "I need the blue one, inbox me details"
+   ]
+  },
+  {
+   "group": 2,
+   "name": "Fabric and quality checkers",
+   "people": 449,
+   "share": 0.14966666666666667,
+   "comments": 2927,
+   "topics": {
+    "Price": 0.1196,
+    "Discount": 0.0307,
+    "Delivery": 0.0946,
+    "Availability": 0.1056,
+    "Size": 0.0875,
+    "Fabric & quality": 0.4018,
+    "Purchase interest": 0.0413,
+    "Store & contact": 0.0393,
+    "Praise": 0.0417,
+    "Other": 0.0379
+   },
+   "negative": 0.36282883498462587,
+   "ready": 0.040655961735565425,
+   "customers": 0.3235394601981551,
+   "languages": {
+    "Roman Urdu": 0.439,
+    "English": 0.428,
+    "Urdu": 0.133
+   },
+   "brands": {
+    "Brand A": 279,
+    "Brand B": 287,
+    "Brand C": 241,
+    "Brand D": 218,
+    "Brand E": 211
+   },
+   "examples": [
+    "kapra bohot patla hai ???",
+    "what is da fabric?",
+    "kwality bilkul bakwas h ???",
+    "jaisa pic mai tha waisa hi mila"
+   ]
+  }
+ ],
+ "trials": [
+  {
+   "groups": 3,
+   "silhouette": 0.17493186625936005,
+   "stability": 0.9731722844971763
+  },
+  {
+   "groups": 4,
+   "silhouette": 0.1865966592400329,
+   "stability": 0.9557973319042914
+  },
+  {
+   "groups": 5,
+   "silhouette": 0.1918256412200962,
+   "stability": 0.9175002598118925
+  },
+  {
+   "groups": 6,
+   "silhouette": 0.18765024065643926,
+   "stability": 0.926326419937493
+  },
+  {
+   "groups": 7,
+   "silhouette": 0.177856848783472,
+   "stability": 0.8014358714923552
+  },
+  {
+   "groups": 8,
+   "silhouette": 0.15631401247872087,
+   "stability": 0.6994649851487517
+  },
+  {
+   "groups": 9,
+   "silhouette": 0.1602217882838907,
+   "stability": 0.7039287452820684
+  }
+ ],
+ "chosen": 6,
+ "people": 3000,
+ "least": 3
+}

@@ -1,0 +1,20 @@
+kind,word,all,Brand A,Brand B,Brand D,Brand C,Brand E
+City,Karachi,174,54,53,28,27,12
+City,Lahore,199,60,48,31,41,19
+City,Islamabad,71,23,13,17,12,6
+City,Rawalpindi,67,15,18,9,17,8
+City,Faisalabad,61,17,13,11,11,9
+City,Multan,55,9,13,9,14,10
+City,Peshawar,36,7,6,4,13,6
+City,Quetta,30,8,4,5,9,4
+Colour,Black,378,92,92,63,76,55
+Colour,White,176,46,43,28,37,22
+Colour,Red,153,46,27,24,30,26
+Colour,Blue,152,49,32,30,28,13
+Colour,Green,104,22,27,13,27,15
+Colour,Pink,110,25,26,27,15,17
+Colour,Yellow,55,15,11,14,10,5
+Size,Small,169,46,55,18,34,16
+Size,Medium,109,26,33,17,21,12
+Size,Large,158,37,55,25,24,17
+Size,XL,62,23,16,11,6,6
