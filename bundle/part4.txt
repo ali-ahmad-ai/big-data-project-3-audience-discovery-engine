@@ -1,0 +1,102 @@
+@@@ src/app_template.html
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audience Discovery Engine</title>
+<style>
+:root{color-scheme:light;--ink:#1c2430;--sub:#566070;--line:#dfe3e8;--bg:#f5f6f4;--main:#0b6e4f;--soft:#dcefe7;--mark:#b4540a;--grey:#b7bdc6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Naskh Arabic",sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line)}.in{max-width:1120px;margin:auto;padding:0 18px}
+h1{font-size:24px;margin:0;padding-top:18px;letter-spacing:-.01em}h2{font-size:20px;margin:26px 0 4px}h3{font-size:15px;margin:0 0 10px}
+p{margin:0 0 12px}.sub{color:var(--sub)}.sim{display:inline-block;background:#fff3e6;color:#8a3f05;border:1px solid #f0c9a4;border-radius:5px;padding:2px 9px;font-size:13px;margin:8px 0 12px}
+nav{display:flex;gap:2px;overflow-x:auto}nav button{font:inherit;border:0;background:none;padding:10px 13px;color:var(--sub);border-bottom:3px solid transparent;white-space:nowrap;cursor:pointer}
+nav button[aria-selected=true]{color:var(--main);border-color:var(--main);font-weight:600}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--main);outline-offset:1px}
+.f{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}label{font-size:13px;color:var(--sub);display:flex;flex-direction:column;gap:3px}
+select{font:inherit;color:var(--ink);padding:7px 9px;border:1px solid #b5bbc4;border-radius:6px;background:#fff;min-width:150px}
+.box{background:#fff;border:1px solid var(--line);border-radius:9px;padding:16px;margin-top:14px;min-width:0}.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.row{display:grid;grid-template-columns:150px 1fr 92px;gap:10px;align-items:center;padding:5px 0;font-size:14px}.row b{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}.row small{color:var(--sub);font-weight:400}
+.t{position:relative;height:18px}.t i{position:absolute;display:block}.rng{top:7px;height:4px;background:#9fcdbb;border-radius:2px}.dot{top:3px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--main);border:2px solid #fff}.one{top:-5px;bottom:-5px;width:1px;background:#8d95a1}
+.bar{top:2px;height:14px;background:var(--main);border-radius:0 3px 3px 0}.bad{background:var(--mark)}.key{display:flex;gap:16px;font-size:13px;color:var(--sub);margin-bottom:6px;flex-wrap:wrap}.key s{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px}
+.sc{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}th{color:var(--sub);font-weight:600}th:first-child,td:first-child,.l{text-align:left}
+.heat td{text-align:center;border:2px solid #fff;white-space:nowrap}.heat th{text-align:center;font-weight:500}.heat td:first-child,.heat th:first-child{text-align:left}
+ul{margin:0;padding-left:18px}.ex li{margin:3px 0}.tag{display:inline-block;font-size:12.5px;padding:1px 8px;border-radius:4px;background:var(--soft);color:#07543c;margin-right:6px}.card h3{font-size:17px;margin:8px 0 6px}.card dl{display:grid;grid-template-columns:92px 1fr;gap:5px 10px;margin:0;font-size:14.5px}.card dt{color:var(--sub)}.card dd{margin:0}
+.reply{background:#f2f5f3;border-radius:6px;padding:7px 10px}textarea{width:100%;min-height:130px;font:inherit;padding:10px;border:1px solid #b5bbc4;border-radius:7px}.go{font:inherit;font-weight:600;background:var(--main);color:#fff;border:0;border-radius:6px;padding:9px 16px;cursor:pointer;margin:8px 8px 0 0}
+section{display:none;padding-bottom:50px}section.on{display:block}
+@media(max-width:820px){.g2,.g3{grid-template-columns:1fr}.row{grid-template-columns:118px 1fr 78px}.f label{flex:1 1 140px}select{min-width:0;width:100%}.card dl{grid-template-columns:1fr;gap:1px}.card dd{margin-bottom:6px}}
+</style></head><body>
+<header><div class="in"><h1>Audience Discovery Engine</h1><p class="sub" style="margin:0">Pakistani lawn suit brands on Instagram, Facebook and TikTok</p><span class="sim" id="sim"></span><nav id="nav" role="tablist"></nav></div></header>
+<main class="in">
+<div class="f" id="filters"><label>Brand<select id="fb"></select></label><label>Platform<select id="fp"></select></label></div>
+<section id="s0"><h2>Which content attracts attention?</h2><p class="sub">1.0 is what we expect for the same brand, platform, campaign and post age. Above 1.0 means more attention. The line shows the 95% range.</p>
+<div class="f"><label>Measure<select id="fm"></select></label></div><div class="g2"><div class="box"><h3>Content type</h3><div id="ct"></div></div><div class="box"><h3>Campaign <span class="sub" style="font-weight:400">(likes plus comments)</span></h3><div id="cc"></div></div></div></section>
+<section id="s1"><h2>What does the audience want?</h2><p class="sub" id="wn"></p>
+<div class="g2"><div class="box"><h3>Share of comments by topic</h3><div class="key"><span><s style="background:var(--main)"></s>Questions and praise</span><span><s style="background:var(--mark)"></s>Complaints</span></div><div id="wt"></div></div>
+<div class="box"><h3>Examples</h3><label style="margin-bottom:8px">Topic<select id="ft"></select></label><ul class="ex" id="we"></ul><h3 style="margin-top:16px">Most requested</h3><div id="wm"></div></div></div>
+<div class="box"><h3>Which content brings which question?</h3><p class="sub">1.5 means the topic is 1.5 times as common as on the other content types. All platforms together.</p><div class="sc"><table class="heat" id="wh"></table></div></div></section>
+<section id="s2"><h2>Which posts are unusual?</h2><p class="sub" id="un"></p><div id="ul"></div></section>
+<section id="s3"><h2>Which audience needs should the brand address?</h2><p class="sub" id="an"></p><div class="g2" id="ag"></div></section>
+<section id="s4"><h2>What should the marketing team do next?</h2><p class="sub" id="nn"></p><div id="nl"></div></section>
+<section id="s5"><h2>Try your own comments</h2><p class="sub">Paste comments, one on each line, or open a CSV or text file. Everything stays in your browser.</p>
+<textarea id="tx" dir="auto" aria-label="Comments, one per line">Price please?
+Is this available in Karachi?
+Very beautiful dress!
+Price bohat zyada hai.
+Delivery kitne din mein hogi?
+Any discount on this suit?
+Ordered last week, still waiting.
+Inbox me details send kar dein.
+آپ کی دکان کہاں ہے؟</textarea><button class="go" id="go">Analyse</button><input type="file" id="fl" accept=".csv,.txt" aria-label="Open a file"><div class="g2"><div class="box"><h3>Topics</h3><div id="ts"></div></div><div class="box"><h3>Summary</h3><div id="tz"></div></div></div><div class="box sc"><table id="tr"></table></div></section>
+<section id="s6"><h2>Data and accuracy</h2><div id="da"></div></section>
+</main><script>
+const D=/*DATA*/null,$=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),pc=(v,d=0)=>(100*v).toFixed(d)+"%",num=v=>v.toLocaleString("en-US");
+const L=D.lists,T=D.topics,tabs=["Content","Needs","Unusual posts","Audience","Next steps","Try it","Data and accuracy"];
+$("sim").textContent=`Simulated data: ${num(D.totals.posts)} posts, ${num(D.totals.comments)} comments. Not real brand figures.`;
+$("nav").innerHTML=tabs.map((t,i)=>`<button role="tab" data-i="${i}">${t}</button>`).join("");
+const fill=(id,l,all)=>$(id).innerHTML=(all?`<option value="-1">${all}</option>`:"")+l.map((v,i)=>`<option value="${i}">${v}</option>`).join("");
+fill("fb",L.brand,"All brands");fill("fp",L.platform,"All platforms");fill("ft",T);fill("fm",["Likes plus comments","Likes","Comments","Shares","Views"]);
+function show(i){document.querySelectorAll("section").forEach((s,j)=>s.classList.toggle("on",i===j));document.querySelectorAll("nav button").forEach((b,j)=>b.setAttribute("aria-selected",i===j));$("filters").style.display=i<5?"":"none";$("fp").parentNode.style.display=i<3?"":"none"}
+$("nav").onclick=e=>{if(e.target.dataset.i){show(+e.target.dataset.i);history.replaceState(null,"","#"+e.target.dataset.i)}};
+// 1. content
+function med(v){v.sort((a,b)=>a-b);const n=v.length,h=n>>1,q=.98*Math.sqrt(n);return{n,m:n%2?v[h]:(v[h-1]+v[h])/2,lo:v[Math.max(Math.floor(n/2-q),0)],hi:v[Math.min(Math.ceil(n/2+q),n-1)]}}
+function dots(id,by,col){const b=+$("fb").value,p=+$("fp").value,rows=L[by].map((name,k)=>{const v=D.posts.filter(r=>r[by==="content_type"?2:3]===k&&(b<0||r[0]===b)&&(p<0||r[1]===p)&&r[col]!==null).map(r=>r[col]);return v.length>=5?{name,...med(v)}:{name,n:v.length}}).sort((x,y)=>(y.m||0)-(x.m||0));
+ const mx=Math.max(1.6,...rows.map(r=>r.hi||0))*1.04,x=v=>100*v/mx;
+ $(id).innerHTML=rows.map(r=>r.m===undefined?`<div class="row"><span>${r.name}</span><span class="sub">Too few posts with this figure (${r.n})</span><b></b></div>`:`<div class="row" title="${r.name}: ${r.m.toFixed(2)}, 95% range ${r.lo.toFixed(2)} to ${r.hi.toFixed(2)}, ${r.n} posts"><span>${r.name}</span><div class="t"><i class="one" style="left:${x(1)}%"></i><i class="rng" style="left:${x(r.lo)}%;width:${x(r.hi-r.lo)}%"></i><i class="dot" style="left:${x(r.m)}%"></i></div><b>${r.m.toFixed(2)} <small>${r.n<20?"few posts":r.n+" posts"}</small></b></div>`).join("")}
+// 2. needs
+function needs(){const b=+$("fb").value,p=+$("fp").value,k=T.map(()=>[0,0]);let n=0;for(const r of D.cube)if((b<0||r[0]===b)&&(p<0||r[1]===p)){n+=r[6];k[r[4]][0]+=r[6];if(r[5]===2)k[r[4]][1]+=r[6]}
+ $("wn").textContent=`${num(n)} comments. A complaint is a comment with negative sentiment.`;bars("wt",T.map((t,i)=>[t,k[i][0]/n,k[i][1]/n]));
+ const c=b<0?"all":L.brand[b];$("wm").innerHTML=["Colour","Size","City"].map(q=>{const m=D.mentions.filter(r=>r.kind===q).sort((x,y)=>(y[c]||0)-(x[c]||0));return`<p style="margin:4px 0"><span class="sub">${q}</span> ${m.slice(0,3).map(r=>`${r.word} (${r[c]||0})`).join(", ")}</p>`}).join("");
+ const S=L.content_type.map(()=>({n:0,t:T.map(()=>0)}));for(const r of D.cube)if(b<0||r[0]===b){S[r[2]].n+=r[6];S[r[2]].t[r[4]]+=r[6]}
+ const all=S.reduce((a,s)=>a+s.n,0),need=T.slice(0,8);$("wh").innerHTML="<tr><th></th>"+L.content_type.map(x=>`<th>${x}</th>`).join("")+"</tr>"+need.map((t,i)=>{const tot=S.reduce((a,s)=>a+s.t[i],0);return`<tr><td>${t}</td>`+S.map(s=>{const l=(s.t[i]/s.n)/((tot-s.t[i])/(all-s.n)),a=Math.min(Math.abs(Math.log2(l)),1);return`<td style="background:${l>=1?`rgba(11,110,79,${(a*.6).toFixed(2)})`:`rgba(140,150,165,${(a*.45).toFixed(2)})`}">${l.toFixed(2)}</td>`}).join("")+"</tr>"}).join("")}
+function bars(id,rows){rows=rows.filter(r=>r[1]>0).sort((a,b)=>b[1]-a[1]);const mx=Math.max(...rows.map(r=>r[1]));$(id).innerHTML=rows.map(([t,a,b])=>`<div class="row" title="${t}: ${pc(a,1)} of comments, ${pc(b/a)} of these are complaints"><span>${t}</span><div class="t"><i class="bar" style="left:0;width:${100*(a-b)/mx}%"></i><i class="bar bad" style="left:calc(${100*(a-b)/mx}% + 2px);width:${100*b/mx}%"></i></div><b>${pc(a)}</b></div>`).join("")}
+$("ft").onchange=()=>$("we").innerHTML=D.examples[T[+$("ft").value]].map(x=>`<li dir="auto">${esc(x)}</li>`).join("");
+// 3. unusual
+function odd(){const b=+$("fb").value,p=+$("fp").value,o=D.unusual.filter(r=>(b<0||r.brand===L.brand[b])&&(p<0||r.platform===L.platform[p]));
+ $("un").textContent=`${o.length} posts differ clearly from posts of the same brand, platform, campaign, content type and age. Unusual does not mean bad. Each one needs a human check.`;
+ $("ul").innerHTML=o.slice(0,40).map(r=>`<div class="box"><b>${r.post_id}</b> <span class="sub">${r.brand}, ${r.platform}, ${r.campaign}, ${r.content_type}</span><ul style="margin:6px 0">${r.why.map(w=>`<li>${esc(w.text)}</li>`).join("")}</ul><p class="sub" style="margin:0 0 4px">Likes ${num(r.likes)}, comments ${num(r.comments)}, shares ${r.shares===null?"not available":num(r.shares)}, views ${r.views===null?"not available":num(r.views)}</p><b style="font-weight:600">${esc(r.check)}</b></div>`).join("")+(o.length>40?`<p class="sub" style="margin-top:12px">Showing the 40 clearest of ${o.length}. Choose a brand or platform to see the rest.</p>`:"")}
+// 4. audience
+function people(){const b=+$("fb").value,B=L.brand[b],G=D.audience.groups,tot=G.reduce((a,g)=>a+(b<0?g.people:g.brands[B]||0),0);
+ $("an").textContent=`${num(D.audience.people)} people who wrote ${D.audience.least} or more comments, grouped by what they talk about. The computer found ${D.audience.chosen} groups without being told what to look for.`+(b<0?"":` People can follow more than one brand.`);
+ $("ag").innerHTML=G.map(g=>{const n=b<0?g.people:g.brands[B]||0,t=Object.entries(g.topics).sort((x,y)=>y[1]-x[1]).slice(0,4),m=t[0][1];return`<div class="box"><h3 style="font-size:17px;margin-bottom:2px">${g.name}</h3><p class="sub">${num(n)} people, ${pc(n/tot)}. ${pc(g.ready)} of comments ready to buy, ${pc(g.negative)} negative.</p>${t.map(([k,v])=>`<div class="row"><span>${k}</span><div class="t"><i class="bar" style="left:0;width:${100*v/m}%"></i></div><b>${pc(v)}</b></div>`).join("")}<ul class="ex" style="margin-top:8px">${g.examples.slice(0,3).map(x=>`<li dir="auto">${esc(x)}</li>`).join("")}</ul></div>`}).join("")}
+// 5. next steps
+function next(){const s=D.steps[+$("fb").value+1];$("nn").textContent=`${s.brand}: ${s.cards.length} steps, the most important first. A step appears only when the data supports it.`;
+ $("nl").innerHTML=s.cards.map((c,i)=>`<div class="box card"><span class="tag">${c.area}</span><span class="sub">${c.evidence} evidence</span><h3>${i+1}. ${esc(c.title)}</h3><dl><dt>Found</dt><dd>${esc(c.found)}</dd><dt>Do this</dt><dd>${esc(c.do)}</dd><dt>Who</dt><dd>${esc(c.team)}</dd><dt>Test it</dt><dd>${esc(c.test)}</dd>${c.reply?`<dt>Ready reply</dt><dd class="reply">${esc(c.reply)}</dd>`:""}</dl></div>`).join("")}
+// 6. the same reader as src/models.py
+const M=D.model,V=new Map(M.vocab.map((k,i)=>[k,i]));
+function norm(t){t=t.toLowerCase().replace(/ي/g,"ی").replace(/ك/g,"ک").replace(/[^a-z0-9?%\u0600-ۿ]+/g," ").replace(/([a-z\u0600-ۿ?])\1{2,}/g,"$1$1").replace(/[0-9]+/g,"0").replace(/([?؟%])/g," $1 ");return t.split(/\s+/).filter(Boolean)}
+function read(text){const w=norm(text),c=new Map(),add=k=>c.set(k,(c.get(k)||0)+1);w.forEach((a,i)=>{add("w:"+a);if(i+1<w.length)add("p:"+a+" "+w[i+1]);new Set(M.ideas.filter(([x])=>a===x||(x.length>3&&a.startsWith(x))).map(x=>x[1])).forEach(k=>add("c:"+k));const s=[..."_"+a+"_"];for(const n of[2,3,4])for(let j=0;j+n<=s.length;j++)add(s.slice(j,j+n).join(""))});
+ const f=[];let z=0;for(const[k,n]of c){const j=V.get(k);if(j!==undefined){const v=(1+Math.log(n))*M.idf[j]*(k.startsWith("c:")?2.5:1);f.push([j,v]);z+=v*v}}z=Math.sqrt(z)||1;const o={};
+ for(const[h,m]of Object.entries(M.heads)){const s=m.b.map((b,k)=>b+f.reduce((a,[j,v])=>a+v/z*m.W[j][k]/100,0)),x=Math.max(...s),e=s.map(v=>Math.exp(v-x)),i=s.indexOf(x);o[h]=m.classes[i];if(h==="topic")o.sure=1/e.reduce((a,b)=>a+b)}
+ if(/[\u0600-ۿ]/.test(text))o.language_type="Urdu";return o}
+function analyse(){const l=$("tx").value.split("\n").map(x=>x.trim()).filter(Boolean).slice(0,5000);if(!l.length){$("ts").innerHTML="Write a comment first.";$("tz").innerHTML=$("tr").innerHTML="";return}
+ const r=l.map(x=>({x,...read(x)})),n=r.length,k=T.map(t=>[t,r.filter(q=>q.topic===t).length/n,r.filter(q=>q.topic===t&&q.sentiment==="Negative").length/n]),sh=f=>pc(r.filter(f).length/n),top=[...k].sort((a,b)=>b[1]-a[1])[0];bars("ts",k);
+ $("tz").innerHTML=`<p>${num(n)} comments. The most common topic is <b>${top[0]}</b>.</p><p>Ready to buy: ${sh(q=>q.purchase_intent==="Ready to buy")}. Negative: ${sh(q=>q.sentiment==="Negative")}. Roman Urdu: ${sh(q=>q.language_type==="Roman Urdu")}.</p><p class="sub">The reader makes mistakes. On real comments it gets about ${Math.round(D.accuracy.real_topics.accuracy*10)} topics in 10 right. A star marks an unsure answer.</p>`;
+ $("tr").innerHTML='<tr><th>Comment</th><th class="l">Topic</th><th class="l">Sentiment</th><th class="l">Purchase intent</th><th class="l">Language</th></tr>'+r.slice(0,200).map(q=>`<tr><td dir="auto">${esc(q.x)}</td><td class="l">${q.topic}${q.sure<.5?" *":""}</td><td class="l">${q.sentiment}</td><td class="l">${q.purchase_intent}</td><td class="l">${q.language_type}</td></tr>`).join("")}
+$("go").onclick=analyse;$("fl").onchange=async e=>{const f=e.target.files[0];if(!f)return;let t=await f.text();if(/\.csv$/i.test(f.name)){const R=[];let a=[""],q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){a[a.length-1]+=c;i++}else q=false}else a[a.length-1]+=c}else if(c==='"')q=true;else if(c===",")a.push("");else if(c==="\n"){R.push(a);a=[""]}else if(c!=="\r")a[a.length-1]+=c}if(a.length>1||a[0])R.push(a);const h=R[0].map(x=>x.toLowerCase()),c=Math.max(0,h.findIndex(x=>/comment_text|^text$|^comment$/.test(x)));t=R.slice(/comment|text/.test(h[c])?1:0).map(x=>(x[c]||"").replace(/\s+/g," ")).join("\n")}$("tx").value=t;analyse()};
+// 7. accuracy
+(()=>{const a=D.accuracy,c=D.check,F=c.fresh.map(x=>pc(x.recall)).join(", "),row=(n,s,b)=>`<tr><td>${n}</td><td>${pc(s.accuracy)}</td><td>${s.macro_f1.toFixed(2)}</td><td>${pc(b)}</td></tr>`;
+$("da").innerHTML=`<div class="box"><h3>Where the data comes from</h3><div class="sc"><table><tr><th>Data</th><th class="l">Kind</th><th class="l">Used for</th></tr><tr><td>${num(D.totals.posts)} posts and ${num(D.totals.comments)} comments, Brand A to Brand E</td><td class="l">Simulated</td><td class="l">All charts, groups and next steps</td></tr><tr><td>${num(a.n.real)} Roman Urdu comments (Roman Urdu Data Set, Zareen Sharf; GitHub copy by Smat26, GPL-3.0)</td><td class="l">Real, public</td><td class="l">Testing sentiment</td></tr><tr><td>${a.n.named} shopping comments from the same data set</td><td class="l">Real, labelled for this project</td><td class="l">Testing topics; ${a.real_page.n} of them for the shop address step</td></tr></table></div></div>
+<div class="box"><h3>How well does it read comments?</h3><div class="sc"><table><tr><th>Test</th><th>Accuracy</th><th>Macro-F1</th><th>Always guessing the commonest</th></tr>${row("Simulated, new phrases: topic",a.new_phrases.topic,a.common.topic)}${row("Simulated, new phrases: sentiment",a.new_phrases.sentiment,a.common.sentiment)}${row("Simulated, new phrases: purchase intent",a.new_phrases.purchase_intent,a.common.purchase_intent)}${row("Simulated, new phrases: language",a.new_phrases.language_type,a.common.language_type)}${row("Real comments: topic",a.real_topics,a.real_common)}${row("Real comments: sentiment",a.real_sentiment,a.real_sentiment_common)}</table></div></div>
+<div class="box"><h3>How well does it find patterns?</h3><p>${c.planted} unusual posts were hidden in the data. The engine flagged ${c.found} posts and ${c.correct} of these were hidden cases (${pc(c.recall)} found, ${pc(c.precision)} of flags correct). On three new data sets it found ${F}.</p><p style="margin:0">The audience groups match the hidden groups for ${pc(c.purity)} of people. Guessing the largest group would match ${pc(c.biggest)}.</p></div>
+<div class="box"><h3>Limits</h3><ul><li>The brands and their numbers are invented. The findings show that the method works, not what real brands should do.</li><li>The real-comment test for topics is small, and one annotator (an AI assistant) made the labels.</li><li>Sentiment on real comments is much weaker than on simulated ones, so check complaints by reading them.</li><li>Links between content and attention are not proof of cause. That is why every step has a test.</li></ul></div>`})();
+function all(){dots("ct","content_type",4+ +$("fm").value);dots("cc","campaign",9);needs();odd();people();next()}
+["fb","fp","fm"].forEach(i=>$(i).onchange=all);all();$("ft").onchange();analyse();show(Math.min(+location.hash.slice(1)||0,6));
+</script></body></html>
