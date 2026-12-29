@@ -17,22 +17,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Unpack the code
+      - name: Apply uploaded fixes
         run: |
-          python - <<'EOF'
-          import glob, os, re, shutil
-          for part in sorted(glob.glob("bundle/*.txt")):
-              text = open(part, encoding="utf-8").read()
-              for block in re.split(r"^@@@ ", text, flags=re.M)[1:]:
-                  name, body = block.split("\n", 1)
-                  name = name.strip()
-                  if name in ("run_all.py", "src/models.py", "src/app_template.html"):
-                      body = body.replace(chr(0x6FF), "\\u06ff")
-                  os.makedirs(os.path.dirname(name) or ".", exist_ok=True)
-                  open(name, "w", encoding="utf-8").write(body.rstrip("\n") + "\n")
-                  print("wrote", name)
-          shutil.rmtree("bundle", ignore_errors=True)
-          EOF
+          if [ -f bundle/fix.patch ]; then
+            git apply --unidiff-zero bundle/fix.patch
+            rm -r bundle
+          fi
       - name: Install
         run: |
           pip install -q -r requirements.txt
