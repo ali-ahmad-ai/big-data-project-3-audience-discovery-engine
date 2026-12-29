@@ -174,6 +174,8 @@ def make_comments(r, posts, odd):
                          k.purchase_intent, lg, k.phrase_id))
     d = pd.DataFrame(rows, columns=["post_id", "commenter_id", "comment_text", "topic", "sentiment",
                                     "purchase_intent", "language_type", "phrase_id"])
+    stored = posts.post_id.map(d.post_id.value_counts()).fillna(0).astype(int)
+    posts["comments_count"] = np.maximum(posts.comments_count, stored)   # a post cannot have fewer comments than we hold
     d.insert(0, "comment_id", [f"C{i + 1:05d}" for i in range(len(d))])
     return d, pd.DataFrame({"commenter_id": [f"U{i + 1:04d}" for i in range(N_PEOPLE)], "group": [names[w] for w in who]})
 

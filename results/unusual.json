@@ -9,16 +9,16 @@
   "comments": 64,
   "shares": null,
   "views": null,
-  "q": 4.749645391853274e-13,
+  "q": 4.290254586355638e-13,
   "why": [
    {
     "signal": "Comments per like",
-    "ratio": 0.018432215818496713,
+    "ratio": 0.01843268164317069,
     "text": "Comments per like only 2% of the expected level"
    },
    {
     "signal": "Likes",
-    "ratio": 26.01585418755411,
+    "ratio": 26.015854187554154,
     "text": "Likes 26.0 times the expected level"
    }
   ],
@@ -34,16 +34,16 @@
   "comments": 24,
   "shares": null,
   "views": 28808,
-  "q": 3.4023952169138443e-11,
+  "q": 3.159931815421343e-11,
   "why": [
    {
     "signal": "Comments per like",
-    "ratio": 0.02432846445489602,
+    "ratio": 0.02434917726948047,
     "text": "Comments per like only 2% of the expected level"
    },
    {
     "signal": "Likes",
-    "ratio": 11.798746601357943,
+    "ratio": 11.798746601358037,
     "text": "Likes 11.8 times the expected level"
    }
   ],
@@ -59,16 +59,16 @@
   "comments": 10,
   "shares": 107,
   "views": 29257,
-  "q": 8.446606529887529e-10,
+  "q": 7.787869165144461e-10,
   "why": [
    {
     "signal": "Comments per like",
-    "ratio": 0.030182813882207175,
+    "ratio": 0.03017840975592818,
     "text": "Comments per like only 3% of the expected level"
    },
    {
     "signal": "Comments",
-    "ratio": 0.12517516823559333,
+    "ratio": 0.12515816941637842,
     "text": "Comments only 13% of the expected level"
    }
   ],
@@ -84,16 +84,16 @@
   "comments": 14,
   "shares": 95,
   "views": 19878,
-  "q": 8.48040973915908e-10,
+  "q": 7.794208812110727e-10,
   "why": [
    {
     "signal": "Comments per like",
-    "ratio": 0.03072946317397232,
+    "ratio": 0.03071744765423137,
     "text": "Comments per like only 3% of the expected level"
    },
    {
     "signal": "Likes",
-    "ratio": 11.296682200545765,
+    "ratio": 11.296682200545847,
     "text": "Likes 11.3 times the expected level"
    }
   ],
@@ -109,21 +109,21 @@
   "comments": 25,
   "shares": 56,
   "views": null,
-  "q": 1.0594452844068045e-09,
+  "q": 9.819153092562691e-10,
   "why": [
    {
     "signal": "Comments per like",
-    "ratio": 0.03158949166327608,
+    "ratio": 0.031591085260610594,
     "text": "Comments per like only 3% of the expected level"
    },
    {
     "signal": "Shares per like",
-    "ratio": 0.11579060551012914,
+    "ratio": 0.11579060551012944,
     "text": "Shares per like only 12% of the expected level"
    },
    {
     "signal": "Likes",
-    "ratio": 9.434056993650985,
+    "ratio": 9.43405699365101,
     "text": "Likes 9.4 times the expected level"
    }
   ],
@@ -139,21 +139,21 @@
   "comments": 5,
   "shares": 28,
   "views": 7918,
-  "q": 4.105653684914927e-09,
+  "q": 3.796948316477114e-09,
   "why": [
    {
     "signal": "Comments per like",
-    "ratio": 0.03480233755745557,
+    "ratio": 0.034790069084278515,
     "text": "Comments per like only 3% of the expected level"
    },
    {
     "signal": "Likes",
-    "ratio": 7.773092508479977,
+    "ratio": 7.773092508480074,
     "text": "Likes 7.8 times the expected level"
    },
    {
     "signal": "Shares per like",
-    "ratio": 0.18832764480650976,
+    "ratio": 0.18832764480650876,
     "text": "Shares per like only 19% of the expected level"
    }
   ],
@@ -169,21 +169,21 @@
   "comments": 8,
   "shares": 29,
   "views": 11408,
-  "q": 5.054103183266054e-09,
+  "q": 4.677731544544559e-09,
   "why": [
    {
     "signal": "Comments per like",
-    "ratio": 0.035619461907267565,
+    "ratio": 0.03560635837589881,
     "text": "Comments per like only 4% of the expected level"
    },
    {
     "signal": "Shares per like",
-    "ratio": 0.07273203010112635,
+    "ratio": 0.07273203010112644,
     "text": "Shares per like only 7% of the expected level"
    },
    {
     "signal": "Likes",
-    "ratio": 11.365664460619543,
+    "ratio": 11.365664460619584,
     "text": "Likes 11.4 times the expected level"
    }
   ],
@@ -239,16 +239,16 @@
   "comments": 6,
   "shares": 57,
   "views": 15563,
-  "q": 2.8018587497176055e-07,
+  "q": 2.6391650378027957e-07,
   "why": [
    {
     "signal": "Comments per like",
-    "ratio": 0.04777869635962608,
+    "ratio": 0.04777863473024196,
     "text": "Comments per like only 5% of the expected level"
    },
    {
     "signal": "Comments",
-    "ratio": 0.0988917716844384,
+    "ratio": 0.09889264453810051,
     "text": "Comments only 10% of the expected level"
    }
   ],
@@ -264,21 +264,21 @@
   "comments": 78,
   "shares": 103,
   "views": 56329,
-  "q": 1.2035556732455121e-06,
+  "q": 1.1412608661407073e-06,
   "why": [
    {
     "signal": "Comments per like",
-    "ratio": 0.05339231727218914,
+    "ratio": 0.053401847508067646,
     "text": "Comments per like only 5% of the expected level"
    },
    {
     "signal": "Shares per like",
-    "ratio": 0.08733956233836518,
+    "ratio": 0.08733956233836507,
     "text": "Shares per like only 9% of the expected level"
    },
    {
     "signal": "Likes",
-    "ratio": 12.65955729980791,
+    "ratio": 12.65955729980792,
     "text": "Likes 12.7 times the expected level"
    }
   ],
@@ -294,16 +294,16 @@
   "comments": 153,
   "shares": 1340,
   "views": 42480,
-  "q": 1.2804373396975245e-06,
+  "q": 1.2804373396981395e-06,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 21.58742156243931,
+    "ratio": 21.587421562439125,
     "text": "Shares per like 21.6 times the expected level"
    },
    {
     "signal": "Shares",
-    "ratio": 18.207319610699425,
+    "ratio": 18.207319610699294,
     "text": "Shares 18.2 times the expected level"
    }
   ],
@@ -319,21 +319,21 @@
   "comments": 22,
   "shares": 48,
   "views": 17152,
-  "q": 1.4050768019605941e-06,
+  "q": 1.3168499627489525e-06,
   "why": [
    {
     "signal": "Comments per like",
-    "ratio": 0.054663638465968646,
+    "ratio": 0.05462318637855732,
     "text": "Comments per like only 5% of the expected level"
    },
    {
     "signal": "Shares per like",
-    "ratio": 0.12887163787826703,
+    "ratio": 0.12887163787826622,
     "text": "Shares per like only 13% of the expected level"
    },
    {
     "signal": "Likes",
-    "ratio": 7.765536578154643,
+    "ratio": 7.7655365781547125,
     "text": "Likes 7.8 times the expected level"
    }
   ],
@@ -349,16 +349,16 @@
   "comments": 16,
   "shares": 33,
   "views": 12951,
-  "q": 1.6309500464888365e-05,
+  "q": 1.54371786537194e-05,
   "why": [
    {
     "signal": "Comments per like",
-    "ratio": 0.06689019742167374,
+    "ratio": 0.06685138802161499,
     "text": "Comments per like only 7% of the expected level"
    },
    {
     "signal": "Shares per like",
-    "ratio": 0.09338854782863179,
+    "ratio": 0.09338854782863175,
     "text": "Shares per like only 9% of the expected level"
    }
   ],
@@ -374,11 +374,11 @@
   "comments": 240,
   "shares": 14,
   "views": 91216,
-  "q": 1.6309500464888365e-05,
+  "q": 1.54371786537194e-05,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 0.057485325418811385,
+    "ratio": 0.057485325418811156,
     "text": "Shares per like only 6% of the expected level"
    }
   ],
@@ -394,11 +394,11 @@
   "comments": 29,
   "shares": 62,
   "views": 16340,
-  "q": 1.6309500464888365e-05,
+  "q": 1.54371786537194e-05,
   "why": [
    {
     "signal": "Comments per like",
-    "ratio": 0.06683128537361972,
+    "ratio": 0.06680269984845909,
     "text": "Comments per like only 7% of the expected level"
    }
   ],
@@ -414,16 +414,16 @@
   "comments": 193,
   "shares": 1981,
   "views": 63696,
-  "q": 1.7055146507567693e-05,
+  "q": 1.7055146507573792e-05,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 17.07528521811648,
+    "ratio": 17.075285218116427,
     "text": "Shares per like 17.1 times the expected level"
    },
    {
     "signal": "Shares",
-    "ratio": 25.112113175991443,
+    "ratio": 25.112113175991308,
     "text": "Shares 25.1 times the expected level"
    }
   ],
@@ -479,16 +479,16 @@
   "comments": 25,
   "shares": 635,
   "views": 12749,
-  "q": 0.00012414344202497783,
+  "q": 0.0001241434420250065,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 14.208890689253876,
+    "ratio": 14.208890689253945,
     "text": "Shares per like 14.2 times the expected level"
    },
    {
     "signal": "Shares",
-    "ratio": 8.49966114302744,
+    "ratio": 8.49966114302741,
     "text": "Shares 8.5 times the expected level"
    }
   ],
@@ -504,21 +504,21 @@
   "comments": 736,
   "shares": 98,
   "views": 234040,
-  "q": 0.00021703269399006377,
+  "q": 0.00021703269399011785,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 0.0742975862252052,
+    "ratio": 0.0742975862252051,
     "text": "Shares per like only 7% of the expected level"
    },
    {
     "signal": "Likes",
-    "ratio": 14.165536243845247,
+    "ratio": 14.16553624384526,
     "text": "Likes 14.2 times the expected level"
    },
    {
     "signal": "Views",
-    "ratio": 5.993437509324487,
+    "ratio": 5.993437509324529,
     "text": "Views 6.0 times the expected level"
    }
   ],
@@ -534,21 +534,21 @@
   "comments": 85,
   "shares": 18,
   "views": null,
-  "q": 0.00027309367410939235,
+  "q": 0.00027309367410946304,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 0.07617873122454102,
+    "ratio": 0.07617873122454098,
     "text": "Shares per like only 8% of the expected level"
    },
    {
     "signal": "Likes",
-    "ratio": 13.31442639424474,
+    "ratio": 13.314426394244764,
     "text": "Likes 13.3 times the expected level"
    },
    {
     "signal": "Comments per like",
-    "ratio": 0.17835148736026085,
+    "ratio": 0.1783182248782389,
     "text": "Comments per like only 18% of the expected level"
    }
   ],
@@ -604,21 +604,21 @@
   "comments": 236,
   "shares": 148,
   "views": 429976,
-  "q": 0.0004049839003009458,
+  "q": 0.0003977747175538745,
   "why": [
    {
     "signal": "Views",
-    "ratio": 15.281431603458387,
+    "ratio": 15.281431603458495,
     "text": "Views 15.3 times the expected level"
    },
    {
     "signal": "Likes",
-    "ratio": 8.431033001706497,
+    "ratio": 8.431033001706512,
     "text": "Likes 8.4 times the expected level"
    },
    {
     "signal": "Shares per like",
-    "ratio": 0.15311621349223586,
+    "ratio": 0.15311621349223647,
     "text": "Shares per like only 15% of the expected level"
    }
   ],
@@ -634,11 +634,11 @@
   "comments": 34,
   "shares": 64,
   "views": 21655,
-  "q": 0.0004049839003009458,
+  "q": 0.0003977747175538745,
   "why": [
    {
     "signal": "Comments per like",
-    "ratio": 0.09093494304959142,
+    "ratio": 0.09091582824209227,
     "text": "Comments per like only 9% of the expected level"
    }
   ],
@@ -694,16 +694,16 @@
   "comments": 307,
   "shares": 101,
   "views": 258678,
-  "q": 0.0005458467119038958,
+  "q": 0.0005458467119040172,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 0.08331378510275173,
+    "ratio": 0.08331378510275154,
     "text": "Shares per like only 8% of the expected level"
    },
    {
     "signal": "Likes",
-    "ratio": 6.205339677823266,
+    "ratio": 6.205339677823311,
     "text": "Likes 6.2 times the expected level"
    }
   ],
@@ -719,16 +719,16 @@
   "comments": 150,
   "shares": 717,
   "views": 26591,
-  "q": 0.0007784506658525633,
+  "q": 0.0007784506658527621,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 11.569171398583338,
+    "ratio": 11.569171398583324,
     "text": "Shares per like 11.6 times the expected level"
    },
    {
     "signal": "Shares",
-    "ratio": 9.428775297706633,
+    "ratio": 9.428775297706615,
     "text": "Shares 9.4 times the expected level"
    }
   ],
@@ -744,21 +744,21 @@
   "comments": 1169,
   "shares": 99,
   "views": 571425,
-  "q": 0.0008150269230252164,
+  "q": 0.0008150269230250345,
   "why": [
    {
     "signal": "Views",
-    "ratio": 13.956045108541739,
+    "ratio": 13.956045108541689,
     "text": "Views 14.0 times the expected level"
    },
    {
     "signal": "Comments",
-    "ratio": 8.143797165434258,
+    "ratio": 8.142952117344018,
     "text": "Comments 8.1 times the expected level"
    },
    {
     "signal": "Likes",
-    "ratio": 6.9394198221838606,
+    "ratio": 6.939419822183929,
     "text": "Likes 6.9 times the expected level"
    }
   ],
@@ -785,13 +785,43 @@
   "check": "Check courier and order records for this campaign."
  },
  {
+  "post_id": "P2518",
+  "brand": "Brand E",
+  "platform": "TikTok",
+  "campaign": "Everyday",
+  "content_type": "Sale announcement",
+  "likes": 6668,
+  "comments": 74,
+  "shares": 53,
+  "views": 13073,
+  "q": 0.0008789057320269598,
+  "why": [
+   {
+    "signal": "Comments per like",
+    "ratio": 0.09989668396867409,
+    "text": "Comments per like only 10% of the expected level"
+   },
+   {
+    "signal": "Shares per like",
+    "ratio": 0.11208813706663491,
+    "text": "Shares per like only 11% of the expected level"
+   },
+   {
+    "signal": "Likes",
+    "ratio": 8.606891765620833,
+    "text": "Likes 8.6 times the expected level"
+   }
+  ],
+  "check": "Few comments for its likes. Check for paid boosting or fake likes."
+ },
+ {
   "post_id": "P0550",
   "brand": "Brand D",
   "platform": "Instagram",
   "campaign": "Eid Collection",
   "content_type": "Reel",
   "likes": 672,
-  "comments": 10,
+  "comments": 22,
   "shares": 30,
   "views": 5956,
   "q": 0.0008908917607272974,
@@ -805,43 +835,13 @@
   "check": "Check stock and restock dates."
  },
  {
-  "post_id": "P2518",
-  "brand": "Brand E",
-  "platform": "TikTok",
-  "campaign": "Everyday",
-  "content_type": "Sale announcement",
-  "likes": 6668,
-  "comments": 74,
-  "shares": 53,
-  "views": 13073,
-  "q": 0.0008908917607272974,
-  "why": [
-   {
-    "signal": "Comments per like",
-    "ratio": 0.09986119012253854,
-    "text": "Comments per like only 10% of the expected level"
-   },
-   {
-    "signal": "Shares per like",
-    "ratio": 0.11208813706663545,
-    "text": "Shares per like only 11% of the expected level"
-   },
-   {
-    "signal": "Likes",
-    "ratio": 8.606891765620734,
-    "text": "Likes 8.6 times the expected level"
-   }
-  ],
-  "check": "Few comments for its likes. Check for paid boosting or fake likes."
- },
- {
   "post_id": "P1581",
   "brand": "Brand C",
   "platform": "Facebook",
   "campaign": "12.12 Sale",
   "content_type": "Product photo",
   "likes": 330,
-  "comments": 22,
+  "comments": 27,
   "shares": 15,
   "views": null,
   "q": 0.0011350304041751527,
@@ -864,11 +864,11 @@
   "comments": 39,
   "shares": 212,
   "views": 14947,
-  "q": 0.0020266510185880083,
+  "q": 0.0020266510185883943,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 10.354861795213276,
+    "ratio": 10.354861795213308,
     "text": "Shares per like 10.4 times the expected level"
    }
   ],
@@ -884,11 +884,11 @@
   "comments": 43,
   "shares": 211,
   "views": 18166,
-  "q": 0.0022922633381540778,
+  "q": 0.0022922633381546455,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 10.200470685090933,
+    "ratio": 10.2004706850909,
     "text": "Shares per like 10.2 times the expected level"
    }
   ],
@@ -924,7 +924,7 @@
   "comments": 179,
   "shares": null,
   "views": 37472,
-  "q": 0.0025327952961022213,
+  "q": 0.002486447365333025,
   "why": [
    {
     "signal": "Availability comments",
@@ -944,11 +944,11 @@
   "comments": 30,
   "shares": null,
   "views": null,
-  "q": 0.0025652997113864333,
+  "q": 0.002486447365333025,
   "why": [
    {
     "signal": "Comments per like",
-    "ratio": 0.11206581402967333,
+    "ratio": 0.11206950953949085,
     "text": "Comments per like only 11% of the expected level"
    }
   ],
@@ -964,11 +964,11 @@
   "comments": 69,
   "shares": 672,
   "views": 30435,
-  "q": 0.003988379177498041,
+  "q": 0.003988379177498387,
   "why": [
    {
     "signal": "Shares",
-    "ratio": 15.993251447416341,
+    "ratio": 15.993251447416213,
     "text": "Shares 16.0 times the expected level"
    }
   ],
@@ -984,11 +984,11 @@
   "comments": 9,
   "shares": 39,
   "views": 5640,
-  "q": 0.004250203431824894,
+  "q": 0.004088105325077073,
   "why": [
    {
     "signal": "Comments per like",
-    "ratio": 0.11824433052891703,
+    "ratio": 0.1181427365590187,
     "text": "Comments per like only 12% of the expected level"
    }
   ],
@@ -1004,16 +1004,16 @@
   "comments": 35,
   "shares": 726,
   "views": 19301,
-  "q": 0.004451056806606229,
+  "q": 0.0044510568066068335,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 9.34560353728264,
+    "ratio": 9.345603537282702,
     "text": "Shares per like 9.3 times the expected level"
    },
    {
     "signal": "Shares",
-    "ratio": 12.26463262232813,
+    "ratio": 12.264632622328053,
     "text": "Shares 12.3 times the expected level"
    }
   ],
@@ -1029,7 +1029,7 @@
   "comments": 165,
   "shares": 410,
   "views": 56739,
-  "q": 0.004451056806606229,
+  "q": 0.0044510568066068335,
   "why": [
    {
     "signal": "Availability comments",
@@ -1049,21 +1049,21 @@
   "comments": 40,
   "shares": 28,
   "views": null,
-  "q": 0.004451056806606229,
+  "q": 0.0044510568066068335,
   "why": [
    {
     "signal": "Likes",
-    "ratio": 11.515874918591985,
+    "ratio": 11.515874918592088,
     "text": "Likes 11.5 times the expected level"
    },
    {
     "signal": "Comments per like",
-    "ratio": 0.15745935849567153,
+    "ratio": 0.1573608086758979,
     "text": "Comments per like only 16% of the expected level"
    },
    {
     "signal": "Shares per like",
-    "ratio": 0.17892429644532792,
+    "ratio": 0.17892429644532742,
     "text": "Shares per like only 18% of the expected level"
    }
   ],
@@ -1079,11 +1079,11 @@
   "comments": 18,
   "shares": 89,
   "views": null,
-  "q": 0.008109242185023862,
+  "q": 0.008109242185025397,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 8.754315772276769,
+    "ratio": 8.754315772276772,
     "text": "Shares per like 8.8 times the expected level"
    }
   ],
@@ -1239,16 +1239,16 @@
   "comments": 429,
   "shares": 389,
   "views": 337957,
-  "q": 0.0394066825112555,
+  "q": 0.03940668251124649,
   "why": [
    {
     "signal": "Views",
-    "ratio": 8.449005829903179,
+    "ratio": 8.44900582990324,
     "text": "Views 8.4 times the expected level"
    },
    {
     "signal": "Likes",
-    "ratio": 6.6210596390996495,
+    "ratio": 6.621059639099703,
     "text": "Likes 6.6 times the expected level"
    }
   ],
@@ -1264,11 +1264,11 @@
   "comments": 112,
   "shares": 207,
   "views": null,
-  "q": 0.04238599369890904,
+  "q": 0.04238599369891533,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 7.138495416052024,
+    "ratio": 7.13849541605203,
     "text": "Shares per like 7.1 times the expected level"
    }
   ],
@@ -1304,11 +1304,11 @@
   "comments": 233,
   "shares": 67,
   "views": 185506,
-  "q": 0.04889586736460192,
+  "q": 0.0488958673645891,
   "why": [
    {
     "signal": "Views",
-    "ratio": 8.166165878731443,
+    "ratio": 8.166165878731544,
     "text": "Views 8.2 times the expected level"
    }
   ],
@@ -1344,11 +1344,11 @@
   "comments": 8,
   "shares": 5,
   "views": null,
-  "q": 0.05330541656540302,
+  "q": 0.053305416565402025,
   "why": [
    {
     "signal": "Likes",
-    "ratio": 0.12123138764285955,
+    "ratio": 0.12123138764286019,
     "text": "Likes only 12% of the expected level"
    }
   ],
@@ -1364,11 +1364,11 @@
   "comments": 30,
   "shares": 487,
   "views": 9706,
-  "q": 0.05507691275028175,
+  "q": 0.05507691275029062,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 6.851307306703715,
+    "ratio": 6.851307306703705,
     "text": "Shares per like 6.9 times the expected level"
    }
   ],
@@ -1384,11 +1384,11 @@
   "comments": 209,
   "shares": 38,
   "views": 93799,
-  "q": 0.05641624200561994,
+  "q": 0.05641624200562874,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 0.14666334147151244,
+    "ratio": 0.1466633414715125,
     "text": "Shares per like only 15% of the expected level"
    }
   ],
@@ -1404,11 +1404,11 @@
   "comments": 350,
   "shares": 902,
   "views": 88601,
-  "q": 0.06377973166538527,
+  "q": 0.06377973166538792,
   "why": [
    {
     "signal": "Shares",
-    "ratio": 10.36635072343605,
+    "ratio": 10.366350723436012,
     "text": "Shares 10.4 times the expected level"
    }
   ],
@@ -1424,11 +1424,11 @@
   "comments": 42,
   "shares": 27,
   "views": 14880,
-  "q": 0.08519972815362557,
+  "q": 0.08519972815362531,
   "why": [
    {
     "signal": "Likes",
-    "ratio": 0.13005912098139422,
+    "ratio": 0.13005912098139516,
     "text": "Likes only 13% of the expected level"
    }
   ],
@@ -1504,21 +1504,21 @@
   "comments": 99,
   "shares": 50,
   "views": 69742,
-  "q": 0.09906599951270859,
+  "q": 0.09906599951272885,
   "why": [
    {
     "signal": "Shares per like",
-    "ratio": 0.1588313296546885,
+    "ratio": 0.15883132965468982,
     "text": "Shares per like only 16% of the expected level"
    },
    {
     "signal": "Likes",
-    "ratio": 6.70943629592229,
+    "ratio": 6.709436295922255,
     "text": "Likes 6.7 times the expected level"
    },
    {
     "signal": "Views",
-    "ratio": 5.940597106638937,
+    "ratio": 5.9405971066390215,
     "text": "Views 5.9 times the expected level"
    }
   ],

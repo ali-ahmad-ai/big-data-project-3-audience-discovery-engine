@@ -56,6 +56,11 @@ def test_every_comment_belongs_to_a_post(posts, labelled):
     assert labelled.post_id.isin(posts.post_id).all() and labelled.comment_id.is_unique
 
 
+def test_no_post_has_more_comments_than_its_count(posts, labelled):
+    held = posts.post_id.map(labelled.post_id.value_counts()).fillna(0)
+    assert (held <= posts.comments_count).all()
+
+
 def test_same_seed_gives_same_data(posts):
     again, _ = make_posts(np.random.default_rng(2026))
     assert (again.likes.to_numpy() == posts.likes.to_numpy()).all()

@@ -145,7 +145,16 @@ table(["Data", "Kind", "Use"], [
     [f"{ac['n']['named']} shopping comments chosen from it", "Real, labelled for this project", "Testing topics"]], [3.0, 1.45, 1.8], (1, 2))
 para("Every simulated row has record_type = SIMULATED. Shares and views are left empty when they are not available. They are never replaced with 0. The simulation "
      "contains known patterns, for example slow delivery at Brand C. They are used only to check whether the engine can find them.")
-para("The Roman Urdu Data Set was compiled by Zareen Sharf and is shared on GitHub by Smat26 under the GPL-3.0 licence. The code downloads one fixed version. Its text is not copied into this project's repository.")
+h("Fields", 2)
+table(["Table", "File", "Fields"], [
+    ["A. Posts", "data/posts.csv", ", ".join(list(posts)[:11])],
+    ["B. Comments", "data/comments_labelled.csv", "post_id, comment_text, language_type, topic, sentiment, purchase_intent"]], [1.1, 1.9, 3.25], (1, 2))
+para("Table A also stores source_url, collection_date and record_type. The source URL is empty because simulated posts have no web page.")
+h("Source of the real comments", 2)
+table(["Item", "Detail"], [
+    ["Data set", "Roman Urdu Data Set, compiled by Zareen Sharf"], ["Source URL", "https://github.com/Smat26/Roman-Urdu-Dataset"],
+    ["Version", "Commit 762ba24"], ["Collection date", "Downloaded on 29 December 2026"], ["Reuse permission", "GPL-3.0 licence"],
+    ["Storage", "The code downloads it. Its text is not copied into this project's repository."]], [1.5, 4.75], (1,))
 h("Other sources in the brief", 2)
 para("The fashion brand paper, the e-commerce order data and the fashion catalogue were not used. The order data has no social media comments, and I could not confirm the reuse terms of these sources.")
 picture("1_data", "Output of the data step.", 5.2)
@@ -172,7 +181,7 @@ table(["Content type", "Posts", "Attention index", "95% range", "Shares index"],
       [[r["name"], r.posts, f"{r['index']:.2f}", f"{r.low:.2f} to {r.high:.2f}", f"{r.shares:.2f}"] for _, r in types.iterrows()], [1.7, 0.8, 1.3, 1.3, 1.15])
 top_share = types.sort_values("shares").iloc[-1]
 para(f"{top_share['name']}s are not the best for likes, but they are shared {top_share.shares:.2f} times as much as expected. They are the better choice for reaching new people.")
-picture("app_content", "Content page of the web app.")
+picture("app_content", "Content page of the web app.", 5.3)
 
 h("5. What does the audience want?")
 neg = com.assign(n=com.sentiment == "Negative").groupby("topic").n.mean()
@@ -214,7 +223,7 @@ picture("app_try", "The eight comments from the brief and one in Urdu.", 5.3)
 
 h("10. Testing")
 para("Automated tests check the data fields, the formulas, the models, the planted patterns and the web app. One test compares the web app with the Python code on 300 comments and on the eight examples in the brief.")
-picture("5_tests", "Output of the test run.", 6.2)
+picture("5_tests", "Output of the test run.", 5.5)
 
 h("11. Limitations")
 points("The brands and figures are simulated. The project shows that the method works, not what a real brand should do.",
